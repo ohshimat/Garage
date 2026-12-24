@@ -27,38 +27,66 @@ title: "Display Interface"
 ### DISP-01 — VGA → HDMI
 eSYNiC，アクティブ，USB音声入力．保有1点．
 
+![DISP-01 現物写真 1](images/DisplayInterface/DISP-01_01.jpg)
+
 ### DISP-02 — VGA → DVI-I
 VGAオス・DVI-Iメス，アナログのみ．保有1点．
+
+![DISP-02 現物写真 1](images/DisplayInterface/DISP-02_01.jpg)
 
 ### DISP-03 — DVI-D → HDMI
 パッシブ．最新申告の全3点を採用．ケーブル型との数量関係は未確認．保有3点．
 
+![DISP-03 現物写真 1](images/DisplayInterface/DISP-03_01.jpg)
+
+![DISP-03 現物写真 2](images/DisplayInterface/DISP-03_02.jpg)
+
+![DISP-03 現物写真 3](images/DisplayInterface/DISP-03_03.jpg)
+
 ### DISP-04 — DP 4-in-1
 BELIN LINK，HDMI/DVI/VGA/Audio．同時出力・仕様未確認．保有4点．
+
+![DISP-04 現物写真 1](images/DisplayInterface/DISP-04_01.jpg)
 
 ### DISP-05 — Mini DP → DP
 RTX A2000付属品，片方にDP 1.4表示．保有2点．
 
+![DISP-05 現物写真 1](images/DisplayInterface/DISP-05_01.jpg)
+
 ### DISP-06 — HDMI → VGA
 UGREEN，アクティブ，音声なし．保有1点．
+
+![DISP-06 現物写真 1](images/DisplayInterface/DISP-06_01.jpg)
 
 ### DISP-07 — DVI-I → VGA
 アナログ・パッシブ，VGA側端子未確認．保有1点．
 
+![DISP-07 現物写真 1](images/DisplayInterface/DISP-07_01.jpg)
+
 ### DISP-08 — DP → HDMI 小型
 直結型，方式・仕様未確認．保有1点．
+
+![DISP-08 現物写真 1](images/DisplayInterface/DISP-08_01.jpg)
 
 ### DISP-09 — DP → HDMI 4K
 ケーブル型，4K表記，リフレッシュレート未確認．保有1点．
 
+![DISP-09 現物写真 1](images/DisplayInterface/DISP-09_01.jpg)
+
 ### DISP-10 — HDFury 1080p
 DVI-D → VGAと推定，接続ケーブル付き，型式・電源未確認．保有2点．
 
+![DISP-10 現物写真 1](images/DisplayInterface/DISP-10_01.jpg)
+
+![DISP-10 現物写真 2](images/DisplayInterface/DISP-10_02.jpg)
+
 ### DISP-11 — DP → DVI-D
 Dell，ケーブル型，方式・端子詳細未確認．保有5点．
+
+![DISP-11 現物写真 1](images/DisplayInterface/DISP-11_01.jpg)
 
 ## 動作確認
 接続方向，解像度，給電，音声，実際の表示を確認する．VGAとDVI-Iのアナログ結線変換だけではHDMIへ変換できない．
 
 ## 現物写真
-撮影済み14枚を別途登録予定．写真は管理番号で識別し，Tools/images/DisplayInterface/ 以下に保存する．現時点では未登録．
+2026-12-24：公開用現物写真14枚を登録．長辺960ピクセルのJPEGとし，EXIFを除去した公開用画像を管理番号で識別する．原写真は別管理する．
