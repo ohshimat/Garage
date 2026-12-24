@@ -1,0 +1,8 @@
+title: Garage
+url: "https://ohshimat.github.io"
+baseurl: "/Garage"
+lang: ja
+markdown: kramdown
+exclude:
+  - README.md
+  - .gitignore
