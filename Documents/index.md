@@ -18,7 +18,7 @@ title: "Documents"
 ## 設計原則・研究ノート
 
 - [Design Principles](DesignPrinciples.html) — 上位理念と設計原則．
-- [Research Progress](ResearchProgress.html) — 実証範囲の管理方針．
+- [Research Progress](ResearchProgress.html) — 実証範囲の管理方針と異種研究機ネットワーク構想．
 - [Coordinative Intelligence](CoordinativeIntelligence.html) — 協調知と共有ドキュメンテーションに関する研究ノート．
 
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．

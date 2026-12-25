@@ -9,6 +9,18 @@ Research Infrastructure & Maintenance Archive
 
 **構造は，できる限り維持する．機能は，活動に応じて柔軟に適応させる．**
 
+## Current focus — 2026-12-25
+
+Garageは，既存資産を再構成し，異なるハードウェア・OSを活かす研究基盤である．動態保存は独立した活動として扱い，機能の継承と復旧可能性を重視する．
+
+| 活動 | 現在の方針・状態 |
+|---|---|
+| [FIAT4500計画](FIAT4500/) | 新しいフレームに余剰パーツを活用．ベース機発送済み・受入前． |
+| [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GBで安定稼働後に96GBを試験．既存A2000は搭載可否に応じてFIAT4500またはRX7へ配置． |
+| [異種研究機ネットワーク](Documents/ResearchProgress.html) | OS・GPUの相違を吸収する連携機構を構想．統合検証は未実施． |
+| [Thunderbolt動態保存](Preservation/Thunderbolt/) | 保存対象3機体を棚卸し．3号機の保守資産3台と3号機改のPlan A／Plan Bを整理． |
+| [設計・運用原則](Documents/DesignPrinciples.html) | 資産活用，異質性への適応，段階的検証，動態保存の実践を整理． |
+
 ## Machines
 
 - [FIAT4500](FIAT4500/) — 主力研究機（構築予定）

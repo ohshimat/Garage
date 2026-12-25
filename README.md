@@ -41,6 +41,13 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 これらは手順書の設計根拠・研究上の考察であり，個別手順の実証結果とは区別する．
 
+### 2026-12-25の活動要約
+
+- FIAT4500：余剰パーツを新フレームで活用する設計意図，Windows 11 Homeの意図的選択，64GB安定後の96GB試験，A2000搭載可否に応じたRX7への資産配分を整理した．詳細は[構成計画](FIAT4500/Configuration.md)．
+- 異種研究機ネットワーク：OS・GPUの違いを吸収する連携構想を[Research Progress](Documents/ResearchProgress.md)に整理した．統合実証は未完了．
+- Thunderbolt：1～3号機の棚卸し・不具合・設定整備，保守資産A・B・C，3号機改のPlan A／Plan Bを[個体記録](Preservation/Thunderbolt/index.md)に集約した．
+- 共通の設計判断を[Design Principles](Documents/DesignPrinciples.md)の実践例に整理した．
+
 ## 3. 機体別資料・共通整備資産
 
 | 対象 | 入口・関連資料 |
