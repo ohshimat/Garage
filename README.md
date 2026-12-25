@@ -56,6 +56,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | HACHIROKU | [機体概要](HACHIROKU/index.md) |
 | RX7 | [機体概要](RX7/index.md) |
 | TOMCAT | [機体概要](TOMCAT/index.md) |
+| XV-Arena | [施設・共通モデル](XV-Arena/index.md) ／ [コンテンツ設計方針](XV-Arena/ContentDesignPrinciples.md) |
 | 共通整備資産 | [Tools](Tools/index.md) ／ [映像接続](Tools/DisplayInterface.md) ／ [ストレージ接続](Tools/StorageInterface.md) ／ [電源](Tools/PowerSupply.md) ／ [入力装備](Tools/InputDevices.md) ／ [工具](Tools/MaintenanceTools.md) ／ [回復メディア](Tools/RecoveryMedia.md) ／ [携行セット](Tools/PortableSet.md) |
 | 動態保存 | [Preservation](Preservation/index.md) ／ [Thunderbolt（MREAL A1）](Preservation/Thunderbolt/index.md) |
 

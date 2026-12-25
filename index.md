@@ -28,6 +28,10 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [RX7](RX7/) — 独立GPU研究機（構築予定）
 - [TOMCAT](TOMCAT/) — ワークステーション
 
+## Research environments
+
+- [XV-Arena](XV-Arena/) — 共通空間モデル・コンテンツ設計方針
+
 ## Shared assets
 
 - [Tools](Tools/) — 共通整備資産
