@@ -7,6 +7,7 @@ title: "Documents"
 
 - [Design Principles](DesignPrinciples.html) — 上位理念と設計原則．
 - [System Backup SOP](SystemBackupSOP.html) — 公開用の標準手順概要．
+- [System Migration SOP](SystemMigrationSOP.html) — 三段階の研究環境と移行前整理に基づく移行標準手順．
 - [Research Progress](ResearchProgress.html) — 実証範囲の管理方針．
 - [Coordinative Intelligence](CoordinativeIntelligence.html) — 協調知と共有ドキュメンテーションに関する研究ノート．
 
