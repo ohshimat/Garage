@@ -27,8 +27,28 @@ XVアリーナの共通空間形状，コンテンツ設計方針，異種描画
 | 資料 | 内容・状態 |
 |---|---|
 | [Content Design Principles](ContentDesignPrinciples.html) | Version 1.0（2026-12-25制定）．座標原点・投影中心・観察者視点の分離 |
-| [基本形状OBJ](Models/XV_Arena_R2_Yup_RH.obj) | 内向き法線，汎用UV，床面・平面壁4面・R2曲面壁4面．39,488 bytes |
+| [ローポリ基本形状OBJ](Models/XV_Arena_R2_Yup_RH.obj) | 公開済み．265頂点・396三角形．詳細は下記 |
 | 全天球UV版OBJ | 標準投影中心3.25m版をチャットで作成済み．リポジトリへの原本登録は未完了 |
+
+## 公開3Dモデル — Low-poly Model
+
+**[OBJダウンロード](Models/XV_Arena_R2_Yup_RH.obj)** ／ [GitHub原本](https://github.com/ohshimat/Garage/blob/main/XV-Arena/Models/XV_Arena_R2_Yup_RH.obj)
+
+| 項目 | 仕様 |
+|---|---|
+| ファイル名 | XV_Arena_R2_Yup_RH.obj |
+| 形式 | Wavefront OBJ |
+| 頂点数 | 265 |
+| 三角形数 | 396 |
+| グループ | 9（床面1，平面壁4，曲面壁4） |
+| 曲面分割 | 90°あたり32分割 |
+| ファイルサイズ | 39,488 bytes |
+| 法線 | 内向き |
+| UV | 汎用UV（床面平面展開，壁面帯状展開） |
+
+軽量な共通空間形状モデルとして公開する．Unity／OpenGL等の開発における空間形状の参照，配置・座標系検証等に用いる．イクイレクタングラー用UVは本版には含まれない．描画エンジンでの手系変換と面方向は実装時に確認する．実機描画テストは未実施．
+
+公開日：2026-12-25．再配布等のライセンス条件は別途定める．
 
 基本形状は設計寸法に基づくモデルであり，実測形状や実機投影補正データとは区別する．Unity／OpenGL等での実描画確認，動的投影中心の実装は今後の検証対象とする．
 
