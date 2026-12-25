@@ -5,11 +5,22 @@ title: "Documents"
 
 # Documents
 
+[Garage README（GitHub原本・手順総覧）](https://github.com/ohshimat/Garage/blob/main/README.md) を共同作業再開時の入口とする．
+
+## 標準手順（SOP / Workflow）
+
+| 文書 | 用途・検証状態 |
+|---|---|
+| [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.2，文書更新実績あり，画像経路再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了． |
+| [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
+| [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
+
+## 設計原則・研究ノート
+
 - [Design Principles](DesignPrinciples.html) — 上位理念と設計原則．
-- [System Backup SOP](SystemBackupSOP.html) — 公開用の標準手順概要．
-- [System Migration SOP](SystemMigrationSOP.html) — 三段階の研究環境と移行前整理に基づく移行標準手順．
 - [Research Progress](ResearchProgress.html) — 実証範囲の管理方針．
-- [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) — 対話から成果物登録・検証・再開までの共同作業標準手順．
 - [Coordinative Intelligence](CoordinativeIntelligence.html) — 協調知と共有ドキュメンテーションに関する研究ノート．
 
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．
+
+更新日：2026-12-25．

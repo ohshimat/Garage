@@ -7,3 +7,68 @@ Research Infrastructure & Maintenance Archive
 **構造は，できる限り維持する．機能は，活動に応じて柔軟に適応させる．**
 
 Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報のみ登録する．写真・技術資料は公開権限と機密情報を確認してから追加する．
+
+[Garageをブラウザで閲覧](https://ohshimat.github.io/Garage/) ／ [Documents：技術文書の目次](Documents/index.md)
+
+## 1. 標準手順一覧（SOP / Workflow）
+
+目的に応じて以下の原本を参照する．各文書の最新版を正とし，ここには手順の全文を重複して掲載しない．
+
+| 手順書 | 主な用途 | 検証状態（2026-12-25） |
+|---|---|---|
+| [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.2．文書更新の反復実績あり．画像経路の再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了 |
+| [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
+| [System Migration SOP](Documents/SystemMigrationSOP.md) | PC間の研究環境移行，移行前整理，三段階の研究環境の再構築 | Ver.0.1．MousePro27からFIAT4500への適用は計画段階 |
+
+### 作業目的から手順を探す
+
+| 作業 | 参照先 |
+|---|---|
+| 新しいチャットでGarageの活動を再開する | [Workflow 第7節](Documents/ChatToGitHubWorkflow.md) |
+| 議論からMarkdown文書を作成し，GitHubへ登録する | [Workflow 第3・4節](Documents/ChatToGitHubWorkflow.md) |
+| 現物写真・バイナリ資産を登録する | [Workflow 第5節，特に5.3節](Documents/ChatToGitHubWorkflow.md) |
+| Connectorの接続障害や転送失敗を切り分ける | [Workflow 第6節](Documents/ChatToGitHubWorkflow.md) |
+| システムイメージを保全し，復元を検証する | [System Backup SOP（S01–S09）](Documents/SystemBackupSOP.md) |
+| 新PCの受入・研究環境の移行・機能検証を行う | [System Migration SOP（M01–M11）](Documents/SystemMigrationSOP.md) |
+
+## 2. 設計・運用方針と研究ノート
+
+| 文書 | 内容 |
+|---|---|
+| [Design Principles](Documents/DesignPrinciples.md) | 上位理念，19の設計・運用原則 |
+| [Coordinative Intelligence](Documents/CoordinativeIntelligence.md) | AIR，共有記憶，協調知，Actor–Model Separation，Harnessの再現性に関する研究ノート |
+| [Research Progress](Documents/ResearchProgress.md) | 研究環境の規模・構成と実証範囲の整理 |
+
+これらは手順書の設計根拠・研究上の考察であり，個別手順の実証結果とは区別する．
+
+## 3. 機体別資料・共通整備資産
+
+| 対象 | 入口・関連資料 |
+|---|---|
+| FIAT4500 | [機体概要](FIAT4500/index.md) ／ [仕様](FIAT4500/Specification.md) ／ [構成](FIAT4500/Configuration.md) ／ [整備手帳](FIAT4500/MaintenanceLog.md) |
+| HACHIROKU | [機体概要](HACHIROKU/index.md) |
+| RX7 | [機体概要](RX7/index.md) |
+| TOMCAT | [機体概要](TOMCAT/index.md) |
+| 共通整備資産 | [Tools](Tools/index.md) ／ [映像接続](Tools/DisplayInterface.md) ／ [ストレージ接続](Tools/StorageInterface.md) ／ [電源](Tools/PowerSupply.md) ／ [入力装備](Tools/InputDevices.md) ／ [工具](Tools/MaintenanceTools.md) ／ [回復メディア](Tools/RecoveryMedia.md) ／ [携行セット](Tools/PortableSet.md) |
+| 動態保存 | [Preservation](Preservation/index.md) ／ [Thunderbolt（MREAL A1）](Preservation/Thunderbolt/index.md) |
+
+機体資料・台帳は個別資産の現状や構成を示す．正式な標準手順と，構成案・棚卸し・整備記録を混同しない．
+
+## 4. 共同作業の再開
+
+新しいチャットでは，このREADMEを入口とし，関連SOPと対象文書の最新原本を取得する．過去のチャットだけに依存せず，原本・変更履歴・未確認事項から活動文脈を再構成する．
+
+再開指示例：
+
+> Garageの共同作業を再開します．ohshimat/Garage の README.md を最初に参照し，今回の目的に対応するSOPと対象文書の最新版を確認してください．既存の設計判断と構造を維持し，成果物を許可された範囲でGitHubへ反映し，登録結果と未確認事項を報告してください．
+
+## 5. READMEの維持
+
+- 手順書を追加・改訂・統合する際は，READMEの該当項目とブラウザ用のDocuments目次を必要に応じて同時更新する．
+- 手順の所在，目的，版，検証状態を記録し，詳細は各原本に集約する．未検証の手順を確立済みとみなさない．
+- 成果物の登録後は原本を再取得して照合し，リンク先の存在と閲覧確認の状態を区別する．
+- 公開用資料と非公開原本を区別する．認証情報，個人情報，研究機密をREADMEに含めない．
+
+**手順の所在を共有し，活動の再開に必要な記憶へ接続する．**
+
+更新日：2026-12-25．

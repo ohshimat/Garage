@@ -20,6 +20,7 @@ Research Infrastructure & Maintenance Archive
 
 - [Tools](Tools/) — 共通整備資産
 - [Preservation](Preservation/) — 動態保存
-- [Documents](Documents/) — 設計原則・技術文書
+- [Documents](Documents/) — 標準手順・設計原則・技術文書
+- [README（手順総覧・共同作業の再開）](https://github.com/ohshimat/Garage/blob/main/README.md)
 
-更新日：2026-12-24
+更新日：2026-12-25
