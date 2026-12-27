@@ -1,0 +1,41 @@
+---
+layout: default
+title: "RESC-01 — Rescue USB"
+permalink: /Tools/RESC-01.html
+---
+
+# RESC-01 — Rescue USB
+
+Garage全体で共用するRescuezilla専用起動USBメモリ．2026-12-27現物確認．
+
+| 項目 | 内容 |
+|---|---|
+| 管理ID | RESC-01 |
+| 容量 | 32GB（本体表記） |
+| 用途 | 外部起動，システムイメージのバックアップ・復元 |
+| 配備 | Garage共通レスキューキット |
+| 外観 | 蛍光緑色のRESCUEラベル，ストラップ付き |
+| NFC | 裏面にタグ装着済み．URL書込み・読取りは未確認 |
+| ソフトウェア | Rescuezilla専用として管理．ISOの版・書込み結果・実機起動は未確認 |
+| 状態 | 現物確認済み，機能検証前 |
+
+![RESC-01 表面：RESCUEラベル](images/RecoveryMedia/RESC-01_01.jpg)
+
+![RESC-01 裏面：32GB表記とNFCタグ](images/RecoveryMedia/RESC-01_02.jpg)
+
+## NFC参照先（固定URL）
+
+[https://ohshimat.github.io/Garage/Tools/RESC-01.html](https://ohshimat.github.io/Garage/Tools/RESC-01.html)
+
+NFCタグに上記URLをNDEF URIとして書き込み，スマートフォンで読取り・ページ表示を確認する．金属外装の影響で読取りが不安定な場合は，耐金属タグまたは適切なスペーサーを検討する．タグには回復キー・認証情報等を格納しない．
+
+## 検証・維持
+
+- ISOのバージョン・取得元・チェックサム・作成日を記録する．既に起動メディアを作成済みの場合は再書込みせず，先に内容を確認する．
+- 各機体で外部起動と内蔵ディスク認識を確認する．復元試験では元ディスクを隔離し，消去可能な予備ディスクを用いる．
+- 起動USB自体はバックアップの保存先にしない．通常の保守ソフトウェア用USBとも分離する．
+- NFCのURLは媒体の更新時にも維持し，履歴・検証結果を本ページに追記する．
+
+関連：[Recovery Media](RecoveryMedia.html) ／ [Rescue Kit](RescueKit.html) ／ [System Backup SOP](../Documents/SystemBackupSOP.html)
+
+更新日：2026-12-27．

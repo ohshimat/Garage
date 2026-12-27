@@ -35,8 +35,10 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 ## Shared assets
 
 - [Tools](Tools/) — 共通整備資産
+- [Rescue Kit](Tools/RescueKit.html) — 共通レスキューキットの準備台帳
+- [RESC-01](Tools/RESC-01.html) — NFC付き32GBレスキューUSB
 - [Preservation](Preservation/) — 動態保存
 - [Documents](Documents/) — 標準手順・設計原則・技術文書
 - [README（手順総覧・共同作業の再開）](https://github.com/ohshimat/Garage/blob/main/README.md)
 
-更新日：2026-12-25
+更新日：2026-12-27

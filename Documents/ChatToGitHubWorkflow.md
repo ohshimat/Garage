@@ -79,7 +79,9 @@ Google Drive等の外部中継ストレージは新たに導入しない．ChatG
 | 2026-12-25 | DISP-12（DVI-Dケーブル4本）の台帳更新（コミット 12bd2bd） | Markdown更新・再取得照合済み．公開用JPEG準備済みとの作業記録あり．この時点では画像本体の登録は未完了． |
 | 2026-12-25（再試験） | DISP-12の960×720 JPEGをBase64テキスト経由でBlob登録 | 元ファイル142,755バイト，Base64 190,340文字，Git Blob SHA一致．画像参照とSOPを同時更新． |
 
-関連：[Display Interface](../Tools/DisplayInterface.html)．
+| 2026-12-27（新規チャット） | RESC-01の現物写真2枚を5.3の手順でBlob登録 | 960×720 JPEG，49,736／50,265バイト．両画像のGit Blob SHA一致．公開表示は別途確認する． |
+
+関連：[Display Interface](../Tools/DisplayInterface.html) ／ [RESC-01](../Tools/RESC-01.html)．
 
 ### 5.2 画像経路の再確立条件
 
@@ -148,6 +150,6 @@ JPEG → Base64テキスト（ASCII） → ChatGPT内部ライブラリ（一時
 
 **Harnessは，一度接続できたことをもって確立したとはいえない．**
 
-接続の可搬性・再現性・復旧可能性を，研究基盤の継続的な検証対象とする．テキスト文書の直接更新は複数回の実績があるが，画像経路は内部テキスト中継により再実証した．全機能の異環境再現試験と新規チャットからの画像転送の再現試験は未完了である．
+接続の可搬性・再現性・復旧可能性を，研究基盤の継続的な検証対象とする．テキスト文書の直接更新は複数回の実績があるが，画像経路は内部テキスト中継により再実証した．2026-12-27，新規チャットで画像2枚のBlob転送を再現し，SHA一致を確認した．全機能の異環境再現試験および閲覧層の検証は引き続き必要である．
 
 関連：[Coordinative Intelligence](CoordinativeIntelligence.html) 第11・12節 ／ [Design Principles](DesignPrinciples.html) ／ [System Migration SOP](SystemMigrationSOP.html)

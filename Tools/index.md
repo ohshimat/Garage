@@ -14,3 +14,10 @@ title: "Tools"
 - [Maintenance Tools](MaintenanceTools.html) — 工具
 - [Recovery Media](RecoveryMedia.html) — 回復装備
 - [Portable Set](PortableSet.html) — 携行構成
+
+- [Rescue Kit](RescueKit.html) — Garage共通レスキューキットの配備・準備台帳
+- [RESC-01](RESC-01.html) — 32GB Rescuezilla専用起動USBの個別記録（NFC参照先）
+
+共通装備，携行セット，機体別装備の配備レベルを区別する．保守ソフトウェアを各機体に一律インストールしない．
+
+更新日：2026-12-27．
