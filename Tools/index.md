@@ -19,6 +19,8 @@ title: "Tools"
 - [RESC-01](RESC-01.html) — 32GB Rescuezilla専用起動USBの個別記録（NFC参照先）
 - [TOOLS-01](TOOLS-01.html) — 64GB USB 3.0保守ソフトウェア用USBの個別記録（NFC参照先）
 
+- [TOOLS Software Update SOP](SoftwareUpdateSOP.html) — ソフトウェア更新標準手順・アカリへの定型依頼文
+
 - [Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBと独立復旧環境の技術解説
 
 共通装備，携行セット，機体別装備の配備レベルを区別する．保守ソフトウェアを各機体に一律インストールしない．
