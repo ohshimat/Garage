@@ -16,12 +16,20 @@ Garage全体で共用する保守ソフトウェア資産庫．2026-12-27現物�
 | インターフェース | USB 3.0（使用者報告） |
 | 外観 | 黒色筐体，青色スライダー，蛍光緑色TOOLSラベル，キーホルダー |
 | 配備 | Garage共通レスキューキット |
-| NFC | タグとみられる白色ラベルを確認．装着・URL書込み・読取りの詳細は要確認 |
+| NFC | NFCタグ装着・蛍光テープ補強済み（使用者報告・写真）．URL書込み・読取りは未確認 |
 | 状態 | 現物確認済み．収録内容・動作未検証 |
 
 ![TOOLS-01 表面：TOOLSラベル](images/RecoveryMedia/TOOLS-01_01.jpg)
 
 ![TOOLS-01 裏面：Transcend・64GB表記](images/RecoveryMedia/TOOLS-01_02.jpg)
+
+## 整備履歴：ラベル補強（2026-12-27）
+
+NFCタグの端が剥がれないよう，蛍光緑のTOOLS識別テープを筐体側面まで回して補強した．補強前の写真も履歴として保持する．補強後の読取りは未確認．
+
+![TOOLS-01 補強後](images/RecoveryMedia/TOOLS-01_03.jpg)
+
+共通の装着上の注意は[Rescue Kit](RescueKit.html)を参照．
 
 ## NFC参照先（固定URL）
 
