@@ -14,7 +14,7 @@ title: "Recovery Media"
 | ID | 装備 | 状態 |
 |---|---|---|
 | [RESC-01](RESC-01.html) | 32GB Rescuezilla専用起動USB（RESCUEラベル，NFCタグ） | 2026-12-27現物確認・NFC書込み完了（使用者報告）．起動・NFC読取り未検証 |
-| 未採番 | 保守ソフトウェア用USB（起動USBと別媒体） | 準備方針 |
+| [TOOLS-01](TOOLS-01.html) | Transcend 64GB USB 3.0 保守ソフトウェア用USB（起動USBと別媒体） | 現物・ラベル確認済み．収録・NFC書込み・動作未確認 |
 
 [Rescue Kit — 配備・準備台帳](RescueKit.html)に共通装備と準備チェックリストを集約する．
 

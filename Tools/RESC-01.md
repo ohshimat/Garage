@@ -37,7 +37,7 @@ Garage全体で共用するRescuezilla専用起動USBメモリ．2026-12-27現�
 
 - ISOのバージョン・取得元・チェックサム・作成日を記録する．既に起動メディアを作成済みの場合は再書込みせず，先に内容を確認する．
 - 各機体で外部起動と内蔵ディスク認識を確認する．復元試験では元ディスクを隔離し，消去可能な予備ディスクを用いる．
-- 起動USB自体はバックアップの保存先にしない．通常の保守ソフトウェア用USBとも分離する．
+- 起動USB自体はバックアップの保存先にしない．通常の保守ソフトウェア用USB [TOOLS-01](TOOLS-01.html) とも分離する．
 - NFCのURLは媒体の更新時にも維持し，履歴・検証結果を本ページに追記する．
 
 関連：[Recovery Media](RecoveryMedia.html) ／ [Rescue Kit](RescueKit.html) ／ [System Backup SOP](../Documents/SystemBackupSOP.html)

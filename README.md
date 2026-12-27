@@ -57,7 +57,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | RX7 | [機体概要](RX7/index.md) |
 | TOMCAT | [機体概要](TOMCAT/index.md) |
 | XV-Arena | [施設・共通モデル](XV-Arena/index.md) ／ [コンテンツ設計方針](XV-Arena/ContentDesignPrinciples.md) |
-| 共通整備資産 | [Tools](Tools/index.md) ／ [映像接続](Tools/DisplayInterface.md) ／ [ストレージ接続](Tools/StorageInterface.md) ／ [電源](Tools/PowerSupply.md) ／ [入力装備](Tools/InputDevices.md) ／ [工具](Tools/MaintenanceTools.md) ／ [回復メディア](Tools/RecoveryMedia.md) ／ [レスキューキット](Tools/RescueKit.md) ／ [RESC-01](Tools/RESC-01.md) ／ [Rescuezilla技術解説](Tools/RescuezillaArchitecture.md) ／ [携行セット](Tools/PortableSet.md) |
+| 共通整備資産 | [Tools](Tools/index.md) ／ [映像接続](Tools/DisplayInterface.md) ／ [ストレージ接続](Tools/StorageInterface.md) ／ [電源](Tools/PowerSupply.md) ／ [入力装備](Tools/InputDevices.md) ／ [工具](Tools/MaintenanceTools.md) ／ [回復メディア](Tools/RecoveryMedia.md) ／ [レスキューキット](Tools/RescueKit.md) ／ [RESC-01](Tools/RESC-01.md) ／ [TOOLS-01](Tools/TOOLS-01.md) ／ [Rescuezilla技術解説](Tools/RescuezillaArchitecture.md) ／ [携行セット](Tools/PortableSet.md) |
 | 動態保存 | [Preservation](Preservation/index.md) ／ [Thunderbolt（MREAL A1）](Preservation/Thunderbolt/index.md) |
 
 機体資料・台帳は個別資産の現状や構成を示す．正式な標準手順と，構成案・棚卸し・整備記録を混同しない．

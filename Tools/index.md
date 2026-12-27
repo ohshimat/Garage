@@ -17,6 +17,7 @@ title: "Tools"
 
 - [Rescue Kit](RescueKit.html) — Garage共通レスキューキットの配備・準備台帳
 - [RESC-01](RESC-01.html) — 32GB Rescuezilla専用起動USBの個別記録（NFC参照先）
+- [TOOLS-01](TOOLS-01.html) — 64GB USB 3.0保守ソフトウェア用USBの個別記録（NFC参照先）
 
 - [Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBと独立復旧環境の技術解説
 
