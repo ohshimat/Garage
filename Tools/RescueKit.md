@@ -19,7 +19,7 @@ title: "Rescue Kit"
 
 | 装備 | 用途 | 状態 |
 |---|---|---|
-| [RESC-01（32GB）](RESC-01.html) | Rescuezilla専用起動USB | 現物・ラベル・NFC装着確認済み．起動未検証 |
+| [RESC-01（32GB）](RESC-01.html) | Rescuezilla専用起動USB | 現物・ラベル・NFC装着確認済み．NFC書込み完了（使用者報告）．読取り・起動未検証 |
 | 保守ソフトウェア用USB（別媒体） | balenaEtcher，SD Memory Card Formatter，FastCopy，WinMerge等の配布・保守 | 準備方針．媒体・収録版・動作未確認 |
 | 外部電源付きSATA–USBアダプタ | 2.5/3.5インチSATA媒体の接続 | 2026-12-26現物確認．動作未検証 |
 | IDE/SATA–USB，M.2 SATA/NVMe USBケース | 旧媒体・SSD接続 | [Storage Interface](StorageInterface.html)参照．対応規格・動作要確認 |
@@ -43,7 +43,8 @@ title: "Rescue Kit"
 
 - [x] RESC-01の現物識別ラベルとNFCタグを装着
 - [ ] Rescuezillaの版・ISO・書込み状態を確認
-- [ ] NFCに固定URLを書き込み，読取り確認
+- [x] NFCタグにURLを書き込み（2026-12-27，使用者報告）
+- [ ] NFC読取り・個別ページ表示を確認
 - [ ] 保守ソフトウェア用の別USBを準備
 - [ ] 接続装備・保存先・携行セットの組合せを確認
 - [ ] 各機体で外部起動・ディスク認識を非破壊で確認
