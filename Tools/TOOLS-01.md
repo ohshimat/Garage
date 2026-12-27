@@ -37,39 +37,50 @@ NFCタグの端が剥がれないよう，蛍光緑のTOOLS識別テープを筐
 
 上記URLをNFCタグに登録する．認証情報・回復キー等はタグや公開台帳に記録しない．
 
-## 収録予定ソフトウェア
+## ソフトウェア資産庫の準備状況
 
-| 名称 | 用途 | 状態 |
-|---|---|---|
-| balenaEtcher | 起動用ISOのUSB書込み | 収録予定 |
-| Rescuezilla ISO | RESC-01の再作成・更新用原本 | 収録予定 |
-| SD Memory Card Formatter | SDカード初期化 | 収録予定 |
-| FastCopy | ファイルコピー・照合 | 収録予定 |
-| WinMerge | ファイル・フォルダ比較 | 収録予定 |
+2026-12-27の取得作業報告に基づき，マスター側で初期計画15パッケージ中14パッケージの原本保全・台帳登録が報告されている．SD Formatterは資料保全・本体取得保留．FastCopyは原本保全段階．HWiNFOは自宅個人試用限定．その他も個別の許諾・実機検証に基づいて配備する．TOOLS-01への複製・照合は未確認．
 
-各ソフトウェアの取得元，版，取得日，対応OS，チェックサム（提供時）を記録する．配布条件を確認し，実行ファイルの安全性を確認する．
+目的別のツール選択，使用条件，基本手順は[TOOLS User Guide](ToolsUserGuide.html)を参照する．
 
-## ディレクトリ構成案
+## ディレクトリ構成
 
 ~~~text
 TOOLS/
 ├── README.md
+├── SoftwareInventory.csv
 ├── BootMedia/
 │   ├── balenaEtcher/
+│   ├── Rufus/
 │   └── ISO/
 ├── Storage/
+│   ├── H2testw/
+│   ├── CrystalDiskInfo/
+│   ├── CrystalDiskMark/
 │   └── SDFormatter/
 ├── FileManagement/
 │   ├── FastCopy/
-│   └── WinMerge/
-├── Diagnostics/
+│   ├── WinMerge/
+│   └── 7-Zip/
+├── Hardware/
+│   ├── CPU-Z/
+│   ├── GPU-Z/
+│   └── HWiNFO/
+├── System/
+│   └── Sysinternals/
+├── DataRecovery/
+│   └── TestDisk-PhotoRec/
 ├── Network/
 └── Documents/
+    ├── ToolsUserGuide.md
+    └── SoftwareUpdateSOP.md
 ~~~
+
+マスターの構成報告に基づく．Documents内のガイド・SOPはローカル配置予定．USB側は許諾確認済みの配備対象に限定する．
 
 ## 継続更新と利用ガイド
 
-利用ガイドは「何をしたいか」を起点とし，適切なツール・運用版・手順へ導く．ソフトウェア管理台帳とは分離し，更新時に両者の整合を確認する．更新依頼文と取得・保全手順は[TOOLS Software Update SOP](SoftwareUpdateSOP.html)に保全する．
+[利用ガイド](ToolsUserGuide.html)は「何をしたいか」を起点とし，適切なツール・運用版・使用可能な条件・手順へ導く．ソフトウェア管理台帳とは分離し，更新時に両者の整合を確認する．更新依頼文と取得・保全手順は[TOOLS Software Update SOP](SoftwareUpdateSOP.html)に保全する．
 
 ## 運用方針
 

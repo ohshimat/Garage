@@ -29,6 +29,8 @@ title: "Rescue Kit"
 
 ## ソフトウェアの準備
 
+[TOOLS User Guide](ToolsUserGuide.html)を入口として，目的に応じたツール，利用できる条件，基本手順を確認する．マスターの取得状況は[TOOLS-01](TOOLS-01.html)を参照する．
+
 | ソフトウェア | 用途 |
 |---|---|
 | [Rescuezilla](RescuezillaArchitecture.html) | 内蔵OSに依存しない外部起動とディスクイメージ保全・復元 |

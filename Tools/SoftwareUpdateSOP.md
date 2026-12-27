@@ -6,7 +6,7 @@ permalink: /Tools/SoftwareUpdateSOP.html
 
 # TOOLS — ソフトウェア更新標準手順とアカリへの依頼文
 
-Version 1.0｜2026-12-27
+Version 1.1｜2026-12-27
 
 ## 1. 目的と管理対象
 
@@ -16,11 +16,11 @@ Version 1.0｜2026-12-27
 |---|---|
 | TOOLSマスター | 配布原本，展開物，版別の資料を保持する． |
 | SoftwareInventory.csv | 名称，版，取得元，取得日，ライセンス，ハッシュ，検証状態，格納先，共通配備可否を記録する． |
-| 目的別利用ガイド | 「何をしたいか」から適切な運用版，手順，注意事項へ導く． |
+| 目的別利用ガイド | 「何をしたいか」から適切な運用版，利用できる条件，手順，注意事項へ導く． |
 | TOOLS-01・独立バックアップ | 配備が許され，検証された内容のみを複製・照合する． |
 | 更新履歴 | 更新理由，旧版維持の理由，変更内容，承認・検証結果を記録する． |
 
-ローカル保全先の標準は `TOOLS/Documents/SoftwareUpdateSOP.md` とする．マスターの実際のルートは作業開始時に確認する．
+ローカル保全先の標準は `TOOLS/Documents/SoftwareUpdateSOP.md` とする．利用ガイドの標準保全先は `TOOLS/Documents/ToolsUserGuide.md` とする．使用条件は利用できる環境・主体・必要な許諾を中心に記述し，未確認条件は確認手順を示す．マスターの実際のルートは作業開始時に確認する．
 
 ## 2. 更新手順
 
@@ -70,4 +70,4 @@ Version 1.0｜2026-12-27
 
 利用ガイド・台帳・依頼文は相互に整合させる．権限のある実行環境で作業し，アクセスできない場合は操作済みと報告しない．認証情報やライセンスキーは公開文書に含めない．
 
-関連：[TOOLS-01](TOOLS-01.html) ／ [Rescue Kit](RescueKit.html)
+関連：[TOOLS User Guide](ToolsUserGuide.html) ／ [TOOLS-01](TOOLS-01.html) ／ [Rescue Kit](RescueKit.html)
