@@ -18,4 +18,6 @@ title: "Recovery Media"
 
 [Rescue Kit — 配備・準備台帳](RescueKit.html)に共通装備と準備チェックリストを集約する．
 
+技術解説：[Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBの起動・独立復旧環境の構造．
+
 更新日：2026-12-27．

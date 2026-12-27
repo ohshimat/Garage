@@ -31,7 +31,7 @@ title: "Rescue Kit"
 
 | ソフトウェア | 用途 |
 |---|---|
-| Rescuezilla | OSに依存しない外部起動とディスクイメージ保全・復元 |
+| [Rescuezilla](RescuezillaArchitecture.html) | 内蔵OSに依存しない外部起動とディスクイメージ保全・復元 |
 | balenaEtcher | 起動用イメージをUSBへ書き込む |
 | SD Memory Card Formatter | SDカードの初期化（USB起動媒体の作成には用いない） |
 | FastCopy | データコピー・照合 |
