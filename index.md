@@ -37,7 +37,8 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [Tools](Tools/) — 共通整備資産
 - [Rescue Kit](Tools/RescueKit.html) — 共通レスキューキットの準備台帳
 - [RESC-01](Tools/RESC-01.html) — NFC付き32GBレスキューUSB
-- [TOOLS-01](Tools/TOOLS-01.html) — 64GB保守ソフトウェア用USB
+- [TOOLS-01](Tools/TOOLS-01.html) — FIAT4500専用の64GB保守ソフトウェア用USB
+- [FIAT4500 保守ツール利用ガイド](Tools/FIAT4500_Tools_Use_Guide.html) — 目的別の利用条件と配備状況
 - [Preservation](Preservation/) — 動態保存
 - [Documents](Documents/) — 標準手順・設計原則・技術文書
 - [README（手順総覧・共同作業の再開）](https://github.com/ohshimat/Garage/blob/main/README.md)
