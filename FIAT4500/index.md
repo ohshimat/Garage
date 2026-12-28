@@ -15,7 +15,7 @@ title: "FIAT4500"
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
 
-2026-12-28時点：ベース機受入済み．Rescuezilla外部起動・[Backup 00（SBK-00）](../Tools/SBK-00.html)作成と対応範囲検証が完了．Windows初期設定は未完了．64GB標準構成を確立した後に96GBを試験する．A2000の追加搭載可否を確認し，搭載できない場合はRX7での活用を検討する．いずれも未実施・未検証．
+2026-12-29時点：ベース機受入済み．Rescuezilla外部起動・[Backup 00（SBK-00）](../Tools/SBK-00.html)作成と対応範囲検証が完了．初期設定再開障害（defaultuser0）をシステムの復元により解消し，Windows初期設定を再開．Backup 01は未作成・未確認．詳細は[SBK-00の復元時注意](../Tools/SBK-00.html)と[整備手帳](MaintenanceLog.html)を参照．64GB標準構成を確立した後に96GBを試験する．A2000の追加搭載可否を確認し，搭載できない場合はRX7での活用を検討する．いずれも未実施・未検証．
 
 ## 名称の由来
 
