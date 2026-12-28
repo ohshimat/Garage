@@ -13,11 +13,17 @@ title: "Recovery Media"
 
 | ID | 装備 | 状態 |
 |---|---|---|
-| [RESC-01](RESC-01.html) | 32GB USB 3.0 Rescuezilla専用起動USB（RESCUEラベル，NFCタグ） | 2026-12-27現物確認・NFC書込み完了（使用者報告）・補強済み．起動・NFC読取り未検証 |
+| [RESC-01](RESC-01.html) | 32GB USB 3.0 Rescuezilla専用起動USB（RESCUEラベル，NFCタグ） | 2026-12-27現物確認・NFC書込み完了（使用者報告）・補強済み．FIAT4500でUEFI起動成功（2026-12-28）．NFC読取り未検証 |
 | [TOOLS-01](TOOLS-01.html) | Transcend 64GB USB 3.0 保守ソフトウェア用USB（起動USBと別媒体） | 現物・NFC装着・ラベル補強確認済み．収録・NFC書込み・動作未確認 |
+
+## システムイメージ保管媒体
+
+| ID | 装備・用途 | 状態 |
+|---|---|---|
+| [SBK-00](SBK-00.html) | I-O DATA 500GB HDD，FIAT4500 Backup 00専用 | 2026-12-28作成成功・対応範囲検証済み．NFC装着済み，URL書込み・読取り未確認．実復元未試験 |
 
 [Rescue Kit — 配備・準備台帳](RescueKit.html)に共通装備と準備チェックリストを集約する．
 
 技術解説：[Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBの起動・独立復旧環境の構造．
 
-更新日：2026-12-27．
+更新日：2026-12-28．

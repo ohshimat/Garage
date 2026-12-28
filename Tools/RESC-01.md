@@ -17,8 +17,8 @@ Garage全体で共用するRescuezilla専用起動USBメモリ．2026-12-27現�
 | 配備 | Garage共通レスキューキット |
 | 外観 | 蛍光緑色のRESCUEラベル，ストラップ付き |
 | NFC | 裏面にタグ装着済み．2026-12-27 URL書込み完了（使用者報告）．蛍光テープで補強済み．補強後の読取り・ページ表示は未確認 |
-| ソフトウェア | Rescuezilla専用として管理．ISOの版・書込み結果・実機起動は未確認 |
-| 状態 | 現物確認済み，機能検証前 |
+| ソフトウェア | Rescuezilla専用として管理．実機起動成功（2026-12-28）．ISOの版・作成時の記録は別途確認 |
+| 状態 | FIAT4500で起動・バックアップ実証済み．実復元未試験 |
 
 ![RESC-01 表面：RESCUEラベル](images/RecoveryMedia/RESC-01_01.jpg)
 
@@ -42,6 +42,10 @@ NFCタグの端が剥がれないよう，蛍光緑の識別テープを筐体�
 
 内蔵OSに依存せず，BIOS／UEFIからUSB上のLive Linuxを起動する独立復旧環境である．[Rescuezilla Architecture — 技術解説](RescuezillaArchitecture.html)に起動構造，RAMとOverlay，ディスク保守機能を整理する．
 
+## 初回実戦投入（2026-12-28）
+
+FIAT4500のF11 Boot Menuで `UEFI: Sony Storage Media 1.00, Partition 2` を選択し起動成功．BIOS設定変更不要．当初はTOOLS-01（Transcend 64GB）を誤接続していたため起動できなかった．媒体のラベルと起動メニューのメーカー・容量を照合する．[SBK-00](SBK-00.html)へのバックアップ作成・対応範囲検証が完了した．
+
 ## 検証・維持
 
 - ISOのバージョン・取得元・チェックサム・作成日を記録する．既に起動メディアを作成済みの場合は再書込みせず，先に内容を確認する．
@@ -51,4 +55,4 @@ NFCタグの端が剥がれないよう，蛍光緑の識別テープを筐体�
 
 関連：[Recovery Media](RecoveryMedia.html) ／ [Rescue Kit](RescueKit.html) ／ [System Backup SOP](../Documents/SystemBackupSOP.html)
 
-更新日：2026-12-27．
+更新日：2026-12-28．
