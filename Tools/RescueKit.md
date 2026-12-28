@@ -23,7 +23,7 @@ title: "Rescue Kit"
 | [TOOLS-01（64GB USB 3.0）](TOOLS-01.html) | balenaEtcher，SD Memory Card Formatter，FastCopy，WinMerge等の配布・保守 | 現物・NFC装着・ラベル補強確認済み．収録・NFC書込み・動作未確認 |
 | 外部電源付きSATA–USBアダプタ | 2.5/3.5インチSATA媒体の接続 | 2026-12-26現物確認．動作未検証 |
 | IDE/SATA–USB，M.2 SATA/NVMe USBケース | 旧媒体・SSD接続 | [Storage Interface](StorageInterface.html)参照．対応規格・動作要確認 |
-| 独立した保存先ディスク | 救出データ・システムイメージの保存 | 作業ごとに容量・空き・健全性を確認．[SBK-00](SBK-00.html)でFIAT4500のBackup 00作成・対応範囲検証済み |
+| 独立した保存先ディスク | 救出データ・システムイメージの保存 | 作業ごとに容量・空き・健全性を確認．[SBK-00](SBK-00.html)でFIAT4500のBackup 00作成・対応範囲検証済み．[SBK-01](SBK-01.html)も対応範囲検証済み |
 | 表示・入力・電源装備 | 起動・BIOS/UEFI・保守作業 | [Portable Set](PortableSet.html)から必要装備を選択 |
 | 保管ケース・チェックリスト | 一括保管，貸出・返却，欠品確認 | 準備予定 |
 
@@ -65,6 +65,7 @@ title: "Rescue Kit"
 - [x] FIAT4500で外部起動・ディスク認識を確認（2026-12-28）
 - [ ] 他機体で外部起動・ディスク認識を確認
 - [x] FIAT4500の独立した保存先SBK-00にイメージ作成・対応範囲検証（2026-12-28）
+- [x] FIAT4500のSBK-01の対応範囲イメージ検証（2026-12-29）
 - [ ] 元ディスクを隔離し，予備ディスクで実復元試験
 - [ ] 検証日・対象機体・結果・残課題を記録
 
@@ -72,4 +73,4 @@ title: "Rescue Kit"
 
 正式なシステム保全・復旧工程は[System Backup SOP](../Documents/SystemBackupSOP.html)に従う．本ページは配備・準備台帳であり，復旧実証済みを意味しない．
 
-更新日：2026-12-28．
+更新日：2026-12-29．

@@ -18,6 +18,7 @@ title: "Tools"
 - [Rescue Kit](RescueKit.html) — Garage共通レスキューキットの配備・準備台帳
 - [RESC-01](RESC-01.html) — 32GB Rescuezilla専用起動USBの個別記録（NFC参照先）
 - [SBK-00](SBK-00.html) — FIAT4500 Backup 00専用HDD（NFC参照先）
+- [SBK-01](SBK-01.html) — FIAT4500 Backup 01専用HDD（NFC参照先）
 - [TOOLS-01](TOOLS-01.html) — 64GB USB 3.0保守ソフトウェア用USBの個別記録（NFC参照先）
 
 - [TOOLS User Guide](ToolsUserGuide.html) — 目的別利用ガイド・利用できる条件・基本手順
@@ -28,4 +29,4 @@ title: "Tools"
 
 共通装備，携行セット，機体別装備の配備レベルを区別する．保守ソフトウェアを各機体に一律インストールしない．
 
-更新日：2026-12-28．
+更新日：2026-12-29．

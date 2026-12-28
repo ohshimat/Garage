@@ -61,3 +61,9 @@ OSプリインストール機でも，販売元の方式により初回ライセ
 プロダクトキー，アカウント情報，回復キーは非公開管理とし，公開ページ・NFC・画面写真には掲載しない．
 
 参照（2026-12-29確認）：[サイコム Windows 11セットアップ](https://support.sycom.co.jp/manual/?page_id=549) ／ [開梱・設置](https://support.sycom.co.jp/manual/?page_id=65) ／ [Microsoft ライセンス認証エラー](https://support.microsoft.com/ja-jp/windows/activation/get-help-with-windows-activation-errors)．
+
+## Backup 01 実績（2026-12-29）
+
+FIAT4500のWindows初期設定後に[SBK-01](../Tools/SBK-01.html)を作成．Verify Imageではsfdiskファイルの存在確認，p1/p3/p4のイメージ検証成功，p2のraw dd検証非対応を確認（3.0分）．Microsoftアカウントによるユーザー登録済み．認証・Windows Update・正常再起動の最終確認，暗号化・回復キー，作成時間・実容量，独立複製・実復元試験は未確認．S01〜S09の完了条件は維持し，イメージ検証成功のみをもって全工程完了としない．
+
+アカウント管理上，Windowsサインインとライセンス認証，OneDrive等の同期，暗号化・回復キーを区別して確認する．個人情報は非公開管理する．

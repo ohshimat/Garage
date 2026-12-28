@@ -21,9 +21,10 @@ title: "Recovery Media"
 | ID | 装備・用途 | 状態 |
 |---|---|---|
 | [SBK-00](SBK-00.html) | I-O DATA 500GB HDD，FIAT4500 Backup 00専用 | 2026-12-28作成成功・対応範囲検証済み．NFC装着済み，URL書込み・読取り未確認．実復元未試験 |
+| [SBK-01](SBK-01.html) | FIAT4500 Backup 01専用HDD | 2026-12-29対応範囲検証済み（3分）．型式・容量・NFC装着等は未確認．実復元未試験 |
 
 [Rescue Kit — 配備・準備台帳](RescueKit.html)に共通装備と準備チェックリストを集約する．
 
 技術解説：[Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBの起動・独立復旧環境の構造．
 
-更新日：2026-12-28．
+更新日：2026-12-29．
