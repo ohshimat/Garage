@@ -19,7 +19,7 @@ title: "FIAT4500"
 
 ## 活動別アカウント運用（2026-12-29確定）
 
-`ohshimat`（ローカルアカウント）は研究工房として研究環境整備・開発・保守に用いる．`toshikazu`（個人用Microsoftアカウントに関連付け済み）は研究書斎としてオンラインドキュメントの活用・論文執筆・文書作成を中心に用いる．両者は管理者グループに所属する．詳細は[構成](Configuration.html)と[Windowsアカウント管理標準手順](../Documents/WindowsAccountManagement.html)を参照．
+`ohshimat`（ローカルアカウント）は研究工房として，必要最小限のオンライン接続を維持しながらローカル主体で研究環境整備・開発・保守に用いる．`toshikazu`（個人用Microsoftアカウントに関連付け済み）は研究書斎として，メール・オンラインドキュメント等による外部接続を積極的に活用し，論文執筆・文書作成・情報交換を行う．二つの活動Moduleは，共通Protocol・Harnessを介してAI Actor（アカリ）と接続する設計とする．両者は管理者グループに所属する．詳細は[構成](Configuration.html)と[Windowsアカウント管理標準手順](../Documents/WindowsAccountManagement.html)を参照．
 
 ## 名称の由来
 

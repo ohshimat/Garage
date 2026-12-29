@@ -14,7 +14,7 @@ title: "Documents"
 | [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.2，文書更新実績あり，画像経路再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了． |
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
-| [Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html) | ローカルユーザー作成・権限・プロファイル管理．Ver.1.3，ローカル先行の標準手順とFIAT4500の活動別アカウント運用を記録．Windows 11 Home実機確認済み． |
+| [Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html) | ローカルユーザー作成・権限・プロファイル管理．Ver.1.4，ローカル先行の標準手順，FIAT4500の活動別アカウント運用・外部接続方針，共通Protocol・Harnessを記録．Windows 11 Home実機確認済み． |
 
 ## 設計原則・研究ノート
 

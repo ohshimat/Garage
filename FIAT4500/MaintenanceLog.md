@@ -34,6 +34,7 @@ Continuous Adaptation：活動，状態観察，経験，整備，調整，再�
 | 2026-12-29 | 個人用アカウントの再構成 | ローカルアカウントを先に作成してから個人用Microsoftアカウントに関連付け．内部ユーザー名とプロファイルパスの維持，MicrosoftAccountへの変更，管理者グループ所属をPowerShellで確認．研究開発用ローカル管理者も維持．旧フォルダの消去・同期・暗号化・認証・通常再起動は未確認．[共通手順](../Documents/WindowsAccountManagement.html)に反映 |
 | 2026-12-29 | Windowsアカウント管理方針の確定 | ローカルアカウントを先に作成し，必要に応じてMicrosoftアカウントへ切り替える方式をGarageの共通標準として採用．[共通手順 Ver.1.2](../Documents/WindowsAccountManagement.html) |
 | 2026-12-29 | 活動別アカウント運用の確定 | `ohshimat`（Local）は研究環境整備・開発・保守，`toshikazu`（MicrosoftAccount）はオンライン文書活用・論文執筆・文書作成を中心とする．両者の管理者所属を確認済み．共通研究資産へのアクセス等は今後検証．[構成](Configuration.html)・[共通手順 Ver.1.3](../Documents/WindowsAccountManagement.html)に反映 |
+| 2026-12-29 | 外部接続方針の確定 | `ohshimat` はローカル主体・必要最小限のオンライン接続，`toshikazu` はメール・オンライン文書等を積極活用する．二つの活動Moduleを共通Protocol・Harnessでアカリに接続する設計．技術的なネットワーク隔離は未実施・未検証．[構成](Configuration.html)・[共通手順 Ver.1.4](../Documents/WindowsAccountManagement.html)に反映 |
 
 詳細：[構成計画](Configuration.html) ／ [SBK-00の復元時注意・回復手順](../Tools/SBK-00.html)．Backup 00はネットワーク設定済み・ライセンス同意前のOOBE未完了状態を保存したもの．初期設定中断と障害の因果関係，SBK-00から実復元した場合の挙動は未検証．ハードウェア移設・性能検証は未実施．
 
