@@ -14,6 +14,7 @@ title: "Documents"
 | [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.2，文書更新実績あり，画像経路再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了． |
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
+| [Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html) | ローカルユーザー作成・権限・プロファイル管理．Ver.1.0，Windows 11 Home実機確認に基づく． |
 
 ## 設計原則・研究ノート
 
@@ -23,4 +24,4 @@ title: "Documents"
 
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．
 
-更新日：2026-12-25．
+更新日：2026-12-29．
