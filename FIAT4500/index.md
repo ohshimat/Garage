@@ -14,7 +14,7 @@ title: "FIAT4500"
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
-- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（照合待ち）](../Tools/SBK-02.html) ／ [SBK-03（段階別実績）](../Tools/SBK-03.html)
+- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html)
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 - [活動適応型資源割当の実機試験計画](ResourceAllocationTestPlan.html) — 比較実験・計測・再現性（未実施）
 
@@ -22,7 +22,7 @@ title: "FIAT4500"
 
 ## 最新進捗（2026-12-31）
 
-64GB標準メモリ構成の初期受入試験合格．内蔵30TBの正式配線・全ストレージ認識，SATA HDD4台のSMART検査，光学ドライブのBlu-ray 1.5GB ZIPコピー・展開が完了（赤＝MB直結，オレンジ＝拡張カード）．SATAデバイス5台の設置・初期動作検証合格．D:を最新システムバックアップ保存先とし，追加2.5インチHDDは見送り．A4500は一時取り外し中，30cmライザー先行実装済み．Backup03C作成成功（Verify未報告，A4500未装着）．多機能フロントパネル発注済み（2027-01-01到着予定），装着後にA4500再装着・新DPケーブル検証へ進む．バックアップ用トレイ案は重複のため割愛．負荷時冷却・光学書込み・Turboは未確認．2026-12-31のFIAT4500整備は終了．[構成と配線](Configuration.html)／[整備手帳](MaintenanceLog.html)．
+64GB標準メモリ構成の初期受入試験合格．内蔵30TBの正式配線・全ストレージ認識，SATA HDD4台のSMART検査，光学ドライブのBlu-ray 1.5GB ZIPコピー・展開が完了（赤＝MB直結，オレンジ＝拡張カード）．SATAデバイス5台の設置・初期動作検証合格．D:を最新システムバックアップ保存先とし，追加2.5インチHDDは見送り．A4500は一時取り外し中，30cmライザー先行実装済み．Backup02C作成成功（Verify未報告，A4500未装着）．多機能フロントパネル発注済み（2027-01-01到着予定），装着後にA4500再装着・新DPケーブル検証へ進む．バックアップ用トレイ案は重複のため割愛．負荷時冷却・光学書込み・Turboは未確認．2026-12-31のFIAT4500整備は終了．[構成と配線](Configuration.html)／[整備手帳](MaintenanceLog.html)．
 
 ### 同日夜の追加進捗
 

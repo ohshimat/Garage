@@ -74,4 +74,10 @@ FIAT4500のWindows初期設定後に[SBK-01](../Tools/SBK-01.html)を作成．Ve
 
 ## 段階別保全の実績と照合待ち（2026-12-31）
 
-[Recovery Media](../Tools/RecoveryMedia.html)に世代一覧を集約し，[SBK-02](../Tools/SBK-02.html)は記録照合待ち，[SBK-03](../Tools/SBK-03.html)は03A作成・Verify成功，03B・03C作成成功（Verify未報告）を記録する．実復元は未確認．保存媒体IDとイメージ世代・作成・Verify・実復元を区別する．
+[Recovery Media](../Tools/RecoveryMedia.html)に世代一覧を集約し，[SBK-02](../Tools/SBK-02.html)は02A作成・Verify成功，02B・02C作成成功（Verify未報告）を記録する．実復元は未確認．保存媒体IDとイメージ世代・作成・Verify・実復元を区別する．
+
+## 保全世代番号の訂正（2026-12-31）
+
+2026-12-31訂正：第3媒体は00から数えてSBK-02であるため，従来のSBK-03をSBK-02へ振り直した（使用者確認）．旧03A／03B／03Cは正式02A／02B／02C，旧03D案は02D案，旧04案は03案とする．作成日・検証結果・保存内容は変更しない．過去のイメージ名・物理ラベル・NFC URLは現物照合まで変更済みとみなさない．
+
+詳細：[SBK-02](../Tools/SBK-02.html)．

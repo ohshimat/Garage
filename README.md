@@ -84,4 +84,10 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 ## 2026-12-31｜公開目次・保全世代の照合
 
-[回復メディア一覧](Tools/RecoveryMedia.md) ／ [SBK-00](Tools/SBK-00.md) ／ [SBK-01](Tools/SBK-01.md) ／ [SBK-02（照合待ち）](Tools/SBK-02.md) ／ [SBK-03](Tools/SBK-03.md)．[公開トップページ](https://ohshimat.github.io/Garage/)と機体・Tools・Documentsの各目次を更新時に照合する．公開用Markdownと非公開原本を区別し，未確認事項を推定で埋めない．
+[回復メディア一覧](Tools/RecoveryMedia.md) ／ [SBK-00](Tools/SBK-00.md) ／ [SBK-01](Tools/SBK-01.md) ／ [SBK-02（旧SBK-03）](Tools/SBK-02.md)．[公開トップページ](https://ohshimat.github.io/Garage/)と機体・Tools・Documentsの各目次を更新時に照合する．公開用Markdownと非公開原本を区別し，未確認事項を推定で埋めない．
+
+## 保全世代番号の訂正（2026-12-31）
+
+2026-12-31訂正：第3媒体は00から数えてSBK-02であるため，従来のSBK-03をSBK-02へ振り直した（使用者確認）．旧03A／03B／03Cは正式02A／02B／02C，旧03D案は02D案，旧04案は03案とする．作成日・検証結果・保存内容は変更しない．過去のイメージ名・物理ラベル・NFC URLは現物照合まで変更済みとみなさない．
+
+詳細：[SBK-02](Tools/SBK-02.md)．
