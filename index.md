@@ -9,13 +9,13 @@ Research Infrastructure & Maintenance Archive
 
 **構造は，できる限り維持する．機能は，活動に応じて柔軟に適応させる．**
 
-## Current focus — 2026-12-29
+## Current focus — 2026-12-31
 
 Garageは，既存資産を再構成し，異なるハードウェア・OSを活かす研究基盤である．動態保存は独立した活動として扱い，機能の継承と復旧可能性を重視する．
 
 | 活動 | 現在の方針・状態 |
 |---|---|
-| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，内蔵30TB認識・SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．A4500再装着・03Cは残工程． |
+| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，内蔵30TB認識・SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．03C作成成功（Verify未報告）．多機能フロントパネル発注済み，取付後A4500再装着予定．2026-12-31の機体整備終了． |
 | [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GB初期検証済み．30cmライザー先行接続，A2000搭載・96GB試験は未検証． |
 | [異種研究機ネットワーク](Documents/ResearchProgress.html) | OS・GPUの相違を吸収する連携機構を構想．統合検証は未実施． |
 | [Thunderbolt動態保存](Preservation/Thunderbolt/) | 保存対象3機体を棚卸し．3号機の保守資産3台と3号機改のPlan A／Plan Bを整理． |
@@ -45,4 +45,4 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [Documents](Documents/) — 標準手順・設計原則・技術文書
 - [README（手順総覧・共同作業の再開）](https://github.com/ohshimat/Garage/blob/main/README.md)
 
-更新日：2026-12-29
+更新日：2026-12-31
