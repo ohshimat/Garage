@@ -24,7 +24,14 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 
 ## 研究構想との接続（2026-12-31）
 
-[FIAT4500 機能分担アーキテクチャ](FIAT4500/ResourceArchitecture.html) — 多層ストレージとCPU・GPUの役割分けを[AI-MR_Bibleの二重AI構想](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)と相互参照する．M2_2 512GB認識済み，A2000 12GB採用確定，実運用・Turboは未検証．
+[FIAT4500 機能分担アーキテクチャ](FIAT4500/ResourceArchitecture.html) — 多層ストレージとCPU・GPUの役割分けを[AI-MR_Bibleの二重AI構想](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html)と相互参照する．M2_2 512GB認識済み，A2000 12GB採用確定，実運用・Turboは未検証．
+
+### 活動適応型資源割当 — 比較実験計画（Ver.0.1）
+
+同一サンドボックスの論理構造を維持し，CPU・GPUの演算割当とモデル・一時データの配置を変更して比較する．演算4構成×記憶4構成＝最大16条件の候補．性能・応答性・相互干渉・安定性・書込み量・復帰性を評価する計画（未実施）．
+
+- [FIAT4500 実機試験計画](FIAT4500/ResourceAllocationTestPlan.html) — 受入・計測・安全・再現性
+- [AI-MR_Bible 研究実験計画](https://ohshimat.github.io/AI-MR_Bible/Engineering/Experiments/ActivityAdaptiveResourceAllocation.html) — 仮説・比較条件・評価・分析
 
 ## Machines
 

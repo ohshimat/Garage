@@ -25,7 +25,7 @@ title: "FIAT4500"
 
 ### 同日夜の追加進捗
 
-M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使用者報告）．公称30.512TB．PITのSMART・データ確認・割当は未実施／未報告．A2000 12GB採用確定（Turbo未検証），背面Type-E→USB-C増設を計画．[機能分担アーキテクチャ](ResourceArchitecture.html)と[AI-MR_Bible](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)を相互参照する．
+M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使用者報告）．公称30.512TB．PITのSMART・データ確認・割当は未実施／未報告．A2000 12GB採用確定（Turbo未検証），背面Type-E→USB-C増設を計画．[機能分担アーキテクチャ](ResourceArchitecture.html)と[AI-MR_Bible](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html)を相互参照する．
 
 ## 活動別アカウント運用（2026-12-29確定）
 

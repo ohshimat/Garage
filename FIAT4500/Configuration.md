@@ -54,7 +54,7 @@ Backup03C作成成功（使用者報告）．Verify・実保存先・実復元�
 
 USB32_TC2は温存方針から背面USB-C増設へ変更．Xiatiaosann Type-E 20ピン→USB-Cメス，約40cm，ブラケット付きケーブルを調達する方針．背面開口部がありTurbo等と干渉しないとの使用者現物判断．調達完了・装着・通信は未確認．既存配線マップは増設前の履歴として維持する．
 
-A2000は12GB版で確定．CPU＝メインプロセス，A4500＝AI Actor，A2000＝AI Frontendの主な演算資源とする構想を[AI-MR_Bible](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)と相互参照する．実装・同時動作は未検証．
+A2000は12GB版で確定．CPU＝メインプロセス，A4500＝AI Actor，A2000＝AI Frontendの主な演算資源とする構想を[AI-MR_Bible](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html)と相互参照する．実装・同時動作は未検証．
 
 ## FIAT計画の設計意図（2026-12-25）
 

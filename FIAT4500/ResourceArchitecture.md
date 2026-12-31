@@ -9,7 +9,7 @@ Version 0.1 — 2026-12-31．教授の設計方針に基づく．ストレージ
 
 **構造は，できる限り維持する．機能は，活動に応じて柔軟に適応させる．**
 
-論理構想は [AI-MR_Bible — 二重AIと機能分担アーキテクチャ](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md) を参照する．本ページは物理資源の役割，運用・整備方針と検証状態を扱う．
+論理構想は [AI-MR_Bible — 二重AIと機能分担アーキテクチャ](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html) を参照する．本ページは物理資源の役割，運用・整備方針と検証状態を扱う．
 
 ## 1．多層ストレージ：機能を持つ記憶空間
 
@@ -67,7 +67,7 @@ Backup03CはM2_2増設前に作成成功（Verify未報告）．その後LITE-ON
 
 ## 5．相互参照
 
-- [AI-MR_Bible：二重AIと機能分担アーキテクチャ](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md) — 論理的責務と検証設計．
+- [AI-MR_Bible：二重AIと機能分担アーキテクチャ](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html) — 論理的責務と検証設計．
 - [FIAT4500構成](Configuration.html)／[整備手帳](MaintenanceLog.html)／[仕様](Specification.html) — 物理的な現状・作業履歴．
 - [Garage設計・運用原則](../Documents/DesignPrinciples.html) — 共通原則．
 
@@ -84,8 +84,8 @@ CPU・GPUの演算能力，SSD・HDDの記憶能力は資源の固有の能力�
 
 COCKPITとPITの役割分けは記憶資源における実践であり，CPU・A4500・A2000の役割分けは演算資源への適用構想である．機能割当は固定的・排他的な制約ではなく，活動・検証結果に応じて再構成する．PITの実運用と二重AIの動作は引き続き未検証．
 
-詳細：[Garage設計・運用原則](../Documents/DesignPrinciples.html) ／ [AI-MR_Bible基本設計原則](https://github.com/ohshimat/AI-MR_Bible/blob/main/Principles/DesignPrinciples/DesignPrinciples.md)．
+詳細：[Garage設計・運用原則](../Documents/DesignPrinciples.html) ／ [AI-MR_Bible基本設計原則](https://ohshimat.github.io/AI-MR_Bible/Principles/DesignPrinciples/DesignPrinciples.html)．
 
 ## 7．機能割当の比較実験（2026-12-31計画）
 
-同一サンドボックスの論理構造を維持して演算4構成・記憶4構成（最大16候補）を比較する．[実機試験計画](ResourceAllocationTestPlan.html)と[AI-MR_Bibleの研究計画](https://github.com/ohshimat/AI-MR_Bible/blob/main/Engineering/Experiments/ActivityAdaptiveResourceAllocation.md)に，受入・統制・評価・再現性・記録の方法を整理した．未実施であり，実験結果ではない．
+同一サンドボックスの論理構造を維持して演算4構成・記憶4構成（最大16候補）を比較する．[実機試験計画](ResourceAllocationTestPlan.html)と[AI-MR_Bibleの研究計画](https://ohshimat.github.io/AI-MR_Bible/Engineering/Experiments/ActivityAdaptiveResourceAllocation.html)に，受入・統制・評価・再現性・記録の方法を整理した．未実施であり，実験結果ではない．

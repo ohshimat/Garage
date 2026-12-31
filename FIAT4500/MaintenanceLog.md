@@ -480,4 +480,4 @@ Backup03Cの作成成功を使用者が報告．従来のA4500再装着後とい
 
 LITE-ON CA3-8D512-Q11 512GB（PCIe Gen3 x4，2018年9月製造）をM2_2に装着．旧SSDから意図せず起動したと報告．正常終了・取り外し後の正常再起動を確認．再装着後21:31のUEFI写真でWindows Boot ManagerのM2_1 Crucial P310 1TBとM2_2 LITE-ON 512GBを確認．M2_1を第一順位に設定（使用者報告）．起動選択の理由は未確定．設定保存・再起動確認，SMART・データ保全・P:割当は未報告．03Cは追加SSD前の保全点．中古SSD受入時は旧起動領域に注意し，既存データ保全を先行する．
 
-A2000 12GB採用確定．背面USB-C用Type-Eケーブル調達方針・空きブラケットの非干渉判断を追加．[機能分担アーキテクチャ](ResourceArchitecture.html)に六つの記憶空間，交換可能なPIT，CPU／A4500／A2000の責務分担を整理し，[AI-MR_Bible](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)と相互参照する．実装済み・構想・未検証を区別する．
+A2000 12GB採用確定．背面USB-C用Type-Eケーブル調達方針・空きブラケットの非干渉判断を追加．[機能分担アーキテクチャ](ResourceArchitecture.html)に六つの記憶空間，交換可能なPIT，CPU／A4500／A2000の責務分担を整理し，[AI-MR_Bible](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html)と相互参照する．実装済み・構想・未検証を区別する．

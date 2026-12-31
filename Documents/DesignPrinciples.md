@@ -29,7 +29,7 @@ Preserve the structure. Adapt the functionality to the activity.
 
 FIAT4500では，同じ記憶能力を持つSSDにCOCKPITとPITという異なる機能を与える．恒常性・書込み負荷・保全・交換方針はその役割に応じて異なる．CPU・メインGPU・サブGPUへのメインプロセス・AI Actor・AI Frontendの割当も同じ考え方に基づく．詳細は[機能分担アーキテクチャ](../FIAT4500/ResourceArchitecture.html)を参照する．
 
-相互参照：[AI-MR_Bibleの設計原則](https://github.com/ohshimat/AI-MR_Bible/blob/main/Principles/DesignPrinciples/DesignPrinciples.md)．
+相互参照：[AI-MR_Bibleの設計原則](https://ohshimat.github.io/AI-MR_Bible/Principles/DesignPrinciples/DesignPrinciples.html)．
 
 ## 設計・運用原則（19項目）
 
@@ -96,7 +96,7 @@ Container Thinking（コンテナ思考）：機能単位で資産を集約し�
 
 ## 2026-12-31｜構造的安定性と機能分担
 
-[FIAT4500の機能分担アーキテクチャ](../FIAT4500/ResourceArchitecture.html)と[AI-MR_Bibleの二重AI構想](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)を相互参照する．ストレージの責務分離は物理構成・運用設計に反映済み．COCKPITは恒常性，PITは交換性，DOCK・EMBASSYは回復性を重視する．演算系ではCPU・A4500・A2000をメインプロセス・AI Actor・AI Frontendに対応させる構想．PITの実運用と二重AIは未検証．既存19原則の実践であり追加ではない．
+[FIAT4500の機能分担アーキテクチャ](../FIAT4500/ResourceArchitecture.html)と[AI-MR_Bibleの二重AI構想](https://ohshimat.github.io/AI-MR_Bible/Sandbox/Architecture/DualAIArchitecture.html)を相互参照する．ストレージの責務分離は物理構成・運用設計に反映済み．COCKPITは恒常性，PITは交換性，DOCK・EMBASSYは回復性を重視する．演算系ではCPU・A4500・A2000をメインプロセス・AI Actor・AI Frontendに対応させる構想．PITの実運用と二重AIは未検証．既存19原則の実践であり追加ではない．
 
 ## 共同作業の継承
 

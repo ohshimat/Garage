@@ -5,7 +5,7 @@ title: "FIAT4500 — 活動適応型資源割当の実機試験計画"
 
 # FIAT4500 — 活動適応型資源割当の実機試験計画
 
-Version 0.1 — 2026-12-31．計画・未実施．研究設計の正本は[AI-MR_Bible：活動適応型資源割当の比較実験計画](https://github.com/ohshimat/AI-MR_Bible/blob/main/Engineering/Experiments/ActivityAdaptiveResourceAllocation.md)とする．本ページは実機準備・安全・構成再現・計測・記録を扱う．
+Version 0.1 — 2026-12-31．計画・未実施．研究設計の正本は[AI-MR_Bible：活動適応型資源割当の比較実験計画](https://ohshimat.github.io/AI-MR_Bible/Engineering/Experiments/ActivityAdaptiveResourceAllocation.html)とする．本ページは実機準備・安全・構成再現・計測・記録を扱う．
 
 ## 1．受入条件
 
@@ -72,7 +72,7 @@ S1は必要最小限の専用試験領域で測定する．OS・アプリはC:�
 
 ## 6．相互参照
 
-- [AI-MR_Bible：比較実験計画 Ver.0.1](https://github.com/ohshimat/AI-MR_Bible/blob/main/Engineering/Experiments/ActivityAdaptiveResourceAllocation.md)
+- [AI-MR_Bible：比較実験計画 Ver.0.1](https://ohshimat.github.io/AI-MR_Bible/Engineering/Experiments/ActivityAdaptiveResourceAllocation.html)
 - [FIAT4500 機能分担アーキテクチャ](ResourceArchitecture.html)
 - [FIAT4500 構成](Configuration.html)／[整備手帳](MaintenanceLog.html)
 
