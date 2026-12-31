@@ -5,16 +5,18 @@ title: "FIAT4500 — 仕様"
 
 # FIAT4500 — 仕様
 
-| 項目 | 選定済み・予定構成 |
+| 項目 | 実装・予定構成（2026-12-31） |
 |---|---|
 | ベース | Sycom Radiant VX3100B760/D4 |
 | 筐体 | Fractal Design CORE 1550S Black |
 | マザーボード | ASRock B760M Pro RS/D4 |
 | CPU | Core i7-14700 |
 | 冷却 | Noctua NH-U12S redux |
-| メモリ | 初期DDR4 8GB×1，32GB×2へ移設予定（64GB）．安定稼働後16GB×2を追加して96GBを試験 |
-| GPU | RTX A4500 20GB（移設予定） |
-| SSD | Crucial P310 1TB |
+| メモリ | Samsung DDR4-3200 32GB×2（64GB），デュアルチャネル・初期受入試験合格．96GBは未試験 |
+| GPU | RTX A4500 20GB（物理搭載歴あり，整備のため一時取り外し中．再装着・動作確認待ち） |
+| SSD | Crucial P310 1TB（C:） |
+| HDD | 1TB（D:）＋8TB×2（E:・F:）＋12TB（G:）＝29TB．総容量30TB |
+| SATA | MB直結3台，拡張カード経由HDD1台・光学ドライブ1台，予備1ポート．正式配線後動作未確認 |
 | 電源 | 750W |
 | OS | Windows 11 Home（異種OS連携の検討を目的とした選択） |
 
