@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="800" viewBox="0 0 1100 800" role="img" aria-labelledby="title desc">
+<title id="title">FIAT4500 内部インターフェース配線マップ</title>
+<desc id="desc">ASRock B760M Pro RS/D4. 2026-12-31. USB32_5_6 connected; USB32_TC2, USB_3_4 and USB_5_6 free; two side SATA ports used, one of two bottom SATA ports free. Not to scale.</desc>
+<rect width="1100" height="800" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#263238">
+<text x="34" y="42" font-size="27" font-weight="bold">FIAT4500 | Internal Interface Map</text>
+<text x="34" y="72" font-size="18">ASRock B760M Pro RS/D4 — 2026-12-31 / Before front panel installation</text>
+<rect x="50" y="105" width="590" height="540" rx="8" fill="#edf2ef" stroke="#5d7868" stroke-width="2"/>
+<text x="68" y="134" font-size="15">Motherboard (schematic)</text>
+<rect x="235" y="180" width="165" height="145" rx="5" fill="#dce0e2" stroke="#7c8589"/>
+<text x="317" y="258" text-anchor="middle" font-size="24">CPU</text>
+<g fill="#b2b8bb"><rect x="478" y="157" width="11" height="218"/><rect x="498" y="157" width="11" height="218"/><rect x="518" y="157" width="11" height="218"/><rect x="538" y="157" width="11" height="218"/></g>
+<text x="513" y="145" font-size="14" text-anchor="middle">DIMM</text>
+<rect x="604" y="225" width="21" height="89" rx="3" fill="#acb4b7"/>
+<text x="590" y="270" font-size="13" text-anchor="end">ATXPWR1</text>
+<rect x="604" y="331" width="21" height="42" rx="3" fill="#367fb5"/>
+<path d="M625 352 H682" stroke="#367fb5" stroke-width="2" fill="none"/>
+<text x="694" y="345" font-size="22" font-weight="bold">USB32_5_6</text>
+<text x="694" y="369" font-size="17">USB 3.2 Gen1 · 19-pin · connected</text>
+<text x="694" y="392" font-size="16" fill="#52616a">Front USB → new panel (planned)</text>
+<rect x="604" y="405" width="21" height="25" rx="3" fill="#269369"/>
+<path d="M625 417 H682" stroke="#269369" stroke-width="2" fill="none"/>
+<text x="694" y="423" font-size="22" font-weight="bold">USB32_TC2</text>
+<text x="694" y="447" font-size="17">USB 3.2 Gen1 · Type-E · free</text>
+<rect x="130" y="443" width="325" height="14" rx="2" fill="#aeb7b8"/>
+<text x="140" y="436" font-size="14">PCIE1</text>
+<rect x="130" y="519" width="96" height="12" rx="2" fill="#aeb7b8"/>
+<rect x="130" y="579" width="325" height="14" rx="2" fill="#aeb7b8"/>
+<text x="140" y="574" font-size="14">PCIE3</text>
+<rect x="478" y="483" width="90" height="82" fill="#dce0e2" stroke="#899396"/>
+<text x="523" y="519" text-anchor="middle" font-size="16">Intel</text><text x="523" y="541" text-anchor="middle" font-size="18">B760</text>
+<rect x="604" y="492" width="21" height="47" rx="3" fill="#367fb5"/>
+<path d="M625 515 H682" stroke="#367fb5" stroke-width="2" fill="none"/>
+<text x="694" y="509" font-size="21" font-weight="bold">SATA3_2 / SATA3_3</text>
+<text x="694" y="533" font-size="17">Side-facing · both in use</text>
+<rect x="348" y="621" width="30" height="16" rx="2" fill="#269369"/>
+<rect x="389" y="621" width="30" height="16" rx="2" fill="#269369"/>
+<path d="M363 637 V666 H84 V683" stroke="#269369" stroke-width="2" fill="none"/>
+<path d="M404 637 V678 H314 V696" stroke="#269369" stroke-width="2" fill="none"/>
+<text x="60" y="704" font-size="20" font-weight="bold">USB_3_4</text>
+<text x="60" y="727" font-size="16">USB 2.0 · 9-pin · free</text>
+<text x="290" y="717" font-size="20" font-weight="bold">USB_5_6</text>
+<text x="290" y="740" font-size="16">USB 2.0 · 9-pin · free</text>
+<g fill="#d79042" stroke="#a76120"><rect x="525" y="621" width="41" height="16" rx="2"/><rect x="575" y="621" width="41" height="16" rx="2"/></g>
+<path d="M545 637 V664 H665 M595 637 V664" stroke="#b66d29" stroke-width="2" fill="none"/>
+<text x="678" y="660" font-size="21" font-weight="bold">SATA3_1 / SATA3_0</text>
+<text x="678" y="684" font-size="17">Bottom edge · one free</text>
+<text x="678" y="706" font-size="15">Which port is free: unconfirmed</text>
+<rect x="60" y="760" width="14" height="14" fill="#367fb5"/><text x="82" y="772" font-size="15">Connected</text>
+<rect x="220" y="760" width="14" height="14" fill="#269369"/><text x="242" y="772" font-size="15">Free USB</text>
+<rect x="363" y="760" width="14" height="14" fill="#d79042"/><text x="385" y="772" font-size="15">Bottom SATA pair</text>
+<text x="650" y="772" font-size="14" fill="#52616a">Not to scale · verify pins before wiring</text>
+</g></svg>
