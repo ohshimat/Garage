@@ -15,7 +15,7 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 
 | 活動 | 現在の方針・状態 |
 |---|---|
-| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，30TBのSATA正式配線完了．D:を最新システムバックアップ保存先に決定．配線後検証・A4500再装着・03Cは残工程． |
+| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，内蔵30TB認識・SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．A4500再装着・03Cは残工程． |
 | [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GB初期検証済み．30cmライザー先行接続，A2000搭載・96GB試験は未検証． |
 | [異種研究機ネットワーク](Documents/ResearchProgress.html) | OS・GPUの相違を吸収する連携機構を構想．統合検証は未実施． |
 | [Thunderbolt動態保存](Preservation/Thunderbolt/) | 保存対象3機体を棚卸し．3号機の保守資産3台と3号機改のPlan A／Plan Bを整理． |
