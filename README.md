@@ -52,7 +52,8 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 | 対象 | 入口・関連資料 |
 |---|---|
-| FIAT4500 | [機体概要](FIAT4500/index.md) ／ [仕様](FIAT4500/Specification.md) ／ [構成](FIAT4500/Configuration.md) ／ [整備手帳](FIAT4500/MaintenanceLog.md) |
+| FIAT4500 | [機体概要](FIAT4500/index.md) ／ [仕様](FIAT4500/Specification.md) ／ [構成](FIAT4500/Configuration.md) ／ [整備手帳](FIAT4500/MaintenanceLog.md) ／ [機能分担アーキテクチャ](FIAT4500/ResourceArchitecture.md) ／ [実機試験計画](FIAT4500/ResourceAllocationTestPlan.md) |
+| MousePro27 | [復旧診断](MousePro27/index.md) |
 | HACHIROKU | [機体概要](HACHIROKU/index.md) |
 | RX7 | [機体概要](RX7/index.md) |
 | TOMCAT | [機体概要](TOMCAT/index.md) |
@@ -80,3 +81,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 **手順の所在を共有し，活動の再開に必要な記憶へ接続する．**
 
 更新日：2026-12-27．
+
+## 2026-12-31｜公開目次・保全世代の照合
+
+[回復メディア一覧](Tools/RecoveryMedia.md) ／ [SBK-00](Tools/SBK-00.md) ／ [SBK-01](Tools/SBK-01.md) ／ [SBK-02（照合待ち）](Tools/SBK-02.md) ／ [SBK-03](Tools/SBK-03.md)．[公開トップページ](https://ohshimat.github.io/Garage/)と機体・Tools・Documentsの各目次を更新時に照合する．公開用Markdownと非公開原本を区別し，未確認事項を推定で埋めない．

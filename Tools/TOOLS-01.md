@@ -89,3 +89,7 @@ TOOLS-01は通常のデータ用USBとして保守ソフトウェア・ISO原本
 関連：[RESC-01](RESC-01.html) ／ [Rescue Kit](RescueKit.html) ／ [Recovery Media](RecoveryMedia.html)
 
 更新日：2026-12-27．
+
+### 2026-12-31追記：実機利用記録との区別
+
+[FIAT4500整備手帳](../FIAT4500/MaintenanceLog.html)にCrystalDiskInfo・CrystalDiskMark・CPU-Z等の実機利用結果が記録されている．これは機体上での動作実績であり，TOOLS-01から直接実行したことや現在のUSB全収録内容を証明しない．初期9件の収録・照合記録は維持し，現行媒体と利用経路は別途照合する．

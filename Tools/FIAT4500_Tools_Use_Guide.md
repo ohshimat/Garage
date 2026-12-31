@@ -131,3 +131,7 @@ permalink: /Tools/FIAT4500_Tools_Use_Guide.html
 - **やり方**：必要なツールを[Microsoft公式](https://learn.microsoft.com/sysinternals/downloads/sysinternals-suite)から取得し，まず表示・確認に限定する．学内管理機での利用は承認を確認する．[許諾確認記録](https://learn.microsoft.com/en-us/sysinternals/license-terms)．
 
 関連：[Tools](index.html) ／ [TOOLS-01](TOOLS-01.html) ／ [RESC-01](RESC-01.html)
+
+## 2026-12-31追記：機体上の動作実績
+
+[整備手帳](../FIAT4500/MaintenanceLog.html)ではCrystalDiskInfo・CrystalDiskMark・CPU-Z・Windowsメモリ診断等の実機利用実績を確認できる．USBからの直接実行・全ソフトの動作試験とは区別する．初期配備情報は[TOOLS-01](TOOLS-01.html)を参照し，現行媒体との照合を継続する．

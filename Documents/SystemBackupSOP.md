@@ -71,3 +71,7 @@ FIAT4500のWindows初期設定後に[SBK-01](../Tools/SBK-01.html)を作成．Ve
 ## Windowsアカウント管理との連携（2026-12-29追記）
 
 初期設定後のローカルユーザー作成・Microsoftアカウントからの切替・権限・プロファイルパス確認は[Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html)を参照する．バックアップの保存時点とその後のアカウント構成を区別し，アカウント変更前に必要なデータ・認証・回復情報を保全する．
+
+## 段階別保全の実績と照合待ち（2026-12-31）
+
+[Recovery Media](../Tools/RecoveryMedia.html)に世代一覧を集約し，[SBK-02](../Tools/SBK-02.html)は記録照合待ち，[SBK-03](../Tools/SBK-03.html)は03A作成・Verify成功，03B・03C作成成功（Verify未報告）を記録する．実復元は未確認．保存媒体IDとイメージ世代・作成・Verify・実復元を区別する．

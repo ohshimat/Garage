@@ -14,6 +14,7 @@ title: "FIAT4500"
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
+- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（照合待ち）](../Tools/SBK-02.html) ／ [SBK-03（段階別実績）](../Tools/SBK-03.html)
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 - [活動適応型資源割当の実機試験計画](ResourceAllocationTestPlan.html) — 比較実験・計測・再現性（未実施）
 
