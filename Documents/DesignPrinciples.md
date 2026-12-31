@@ -74,6 +74,10 @@ Container Thinking（コンテナ思考）：機能単位で資産を集約し�
 
 小型車体に演算・資料保管・媒体アクセス・自己保守機能を集約する移動指揮車の比喩は，Operational AutonomyとPersonal Maintainabilityの実践として位置づける．新規原則の追加ではない．
 
+## 2026-12-31｜構造的安定性と機能分担
+
+[FIAT4500の機能分担アーキテクチャ](../FIAT4500/ResourceArchitecture.html)と[AI-MR_Bibleの二重AI構想](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)を相互参照する．ストレージの責務分離は物理構成・運用設計に反映済み．COCKPITは恒常性，PITは交換性，DOCK・EMBASSYは回復性を重視する．演算系ではCPU・A4500・A2000をメインプロセス・AI Actor・AI Frontendに対応させる構想．PITの実運用と二重AIは未検証．既存19原則の実践であり追加ではない．
+
 ## 共同作業の継承
 
 判断理由，実証結果，未確認事項，次の作業を記録する．手順書は人間とAIの共同作業を再開するための道しるべである．

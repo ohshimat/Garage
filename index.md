@@ -22,6 +22,10 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 | [Thunderbolt動態保存](Preservation/Thunderbolt/) | 保存対象3機体を棚卸し．3号機の保守資産3台と3号機改のPlan A／Plan Bを整理． |
 | [設計・運用原則](Documents/DesignPrinciples.html) | 資産活用，異質性への適応，段階的検証，動態保存の実践を整理． |
 
+## 研究構想との接続（2026-12-31）
+
+[FIAT4500 機能分担アーキテクチャ](FIAT4500/ResourceArchitecture.html) — 多層ストレージとCPU・GPUの役割分けを[AI-MR_Bibleの二重AI構想](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)と相互参照する．M2_2 512GB認識済み，A2000 12GB採用確定，実運用・Turboは未検証．
+
 ## Machines
 
 - [FIAT4500](FIAT4500/) — 主力研究機（構築中）

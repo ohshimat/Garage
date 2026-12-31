@@ -14,12 +14,17 @@ title: "FIAT4500"
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
+- [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 
 2026-12-29時点の履歴：ベース機受入済み．Rescuezilla外部起動・[Backup 00（SBK-00）](../Tools/SBK-00.html)作成と対応範囲検証が完了．初期設定再開障害（defaultuser0）をシステムの復元により解消し，Windows初期設定を再開．[Backup 01（SBK-01）](../Tools/SBK-01.html)を作成し，対応範囲のイメージ検証に成功（3分）．認証・更新・通常再起動の最終確認と実復元試験は未確認．詳細は[SBK-00の復元時注意](../Tools/SBK-00.html)と[整備手帳](MaintenanceLog.html)を参照．64GB標準構成を確立した後に96GBを試験する．A2000の追加搭載可否を確認し，搭載できない場合はRX7での活用を検討する．当時は未実施・未検証．
 
 ## 最新進捗（2026-12-31）
 
 64GB標準メモリ構成の初期受入試験合格．内蔵30TBの正式配線・全ストレージ認識，SATA HDD4台のSMART検査，光学ドライブのBlu-ray 1.5GB ZIPコピー・展開が完了（赤＝MB直結，オレンジ＝拡張カード）．SATAデバイス5台の設置・初期動作検証合格．D:を最新システムバックアップ保存先とし，追加2.5インチHDDは見送り．A4500は一時取り外し中，30cmライザー先行実装済み．Backup03C作成成功（Verify未報告，A4500未装着）．多機能フロントパネル発注済み（2027-01-01到着予定），装着後にA4500再装着・新DPケーブル検証へ進む．バックアップ用トレイ案は重複のため割愛．負荷時冷却・光学書込み・Turboは未確認．2026-12-31のFIAT4500整備は終了．[構成と配線](Configuration.html)／[整備手帳](MaintenanceLog.html)．
+
+### 同日夜の追加進捗
+
+M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使用者報告）．公称30.512TB．PITのSMART・データ確認・割当は未実施／未報告．A2000 12GB採用確定（Turbo未検証），背面Type-E→USB-C増設を計画．[機能分担アーキテクチャ](ResourceArchitecture.html)と[AI-MR_Bible](https://github.com/ohshimat/AI-MR_Bible/blob/main/Sandbox/Architecture/DualAIArchitecture.md)を相互参照する．
 
 ## 活動別アカウント運用（2026-12-29確定）
 
