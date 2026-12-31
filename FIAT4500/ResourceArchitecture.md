@@ -72,3 +72,16 @@ Backup03CはM2_2増設前に作成成功（Verify未報告）．その後LITE-ON
 - [Garage設計・運用原則](../Documents/DesignPrinciples.html) — 共通原則．
 
 Garageで得た実機検証結果をBibleへ還元し，Bibleで形成された論理的要求をGarageの構成・整備計画へ還元する．
+
+## 6．能力と機能の区別（2026-12-31追補）
+
+CPU・GPUの演算能力，SSD・HDDの記憶能力は資源の固有の能力であり，メインプロセス，AI Actor，AI Frontend，COCKPIT，PIT等の活動上の機能を一意に決めるものではない．何をどのように演算するか，何をどのように読み書きするかを活動に応じて適応させる．
+
+| 資源 | 固有の能力 | 機能の具体化・適応対象 |
+|---|---|---|
+| CPU・GPU | 演算 | 処理対象，モデル，プロセス割当，処理の調停・接続 |
+| SSD・HDD | 記憶 | データの種類，配置，アクセス頻度，保全・交換方針 |
+
+COCKPITとPITの役割分けは記憶資源における実践であり，CPU・A4500・A2000の役割分けは演算資源への適用構想である．機能割当は固定的・排他的な制約ではなく，活動・検証結果に応じて再構成する．PITの実運用と二重AIの動作は引き続き未検証．
+
+詳細：[Garage設計・運用原則](../Documents/DesignPrinciples.html) ／ [AI-MR_Bible基本設計原則](https://github.com/ohshimat/AI-MR_Bible/blob/main/Principles/DesignPrinciples/DesignPrinciples.md)．
