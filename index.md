@@ -15,7 +15,7 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 
 | 活動 | 現在の方針・状態 |
 |---|---|
-| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[02C作成成功](Tools/SBK-02.html)（Verify未報告，M2_2増設前）．同日夜M2_2 512GB認識・M2_1優先起動設定，公称30.512TB（PIT運用未検証）．多機能フロントパネル発注済み，取付後A4500再装着予定．2026-12-31の機体整備終了． |
+| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[03C作成成功](Tools/SBK-02.html)（Verify未報告，M2_2増設前）．同日夜M2_2 512GB認識・M2_1優先起動設定，公称30.512TB（PIT運用未検証）．多機能フロントパネル発注済み，取付後A4500再装着予定．2026-12-31の機体整備終了． |
 | [MousePro27復旧診断](MousePro27/) | CPUファン回転，映像・ディスクアクセス・UEFI表示なし．非破壊診断で改善なし．A4500はFIAT4500に維持し，独立診断を2027年へ継続． |
 | [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GB初期検証済み．30cmライザー先行接続，A2000搭載・96GB試験は未検証． |
 | [異種研究機ネットワーク](Documents/ResearchProgress.html) | OS・GPUの相違を吸収する連携機構を構想．統合検証は未実施． |
@@ -52,7 +52,7 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [RESC-01](Tools/RESC-01.html) — NFC付き32GBレスキューUSB
 - [SBK-00](Tools/SBK-00.html) — FIAT4500の初期設定前システム保全媒体
 - [SBK-01](Tools/SBK-01.html) — FIAT4500の初期設定後システム保全媒体
-- [SBK-02](Tools/SBK-02.html) — 02A・02B・02Cの実績と次期保全計画（旧SBK-03）
+- [SBK-02](Tools/SBK-02.html) — 03A・03B・03Cの実績と次期保全計画（旧SBK-03）
 - [Recovery Media（保全世代一覧）](Tools/RecoveryMedia.html)
 - [TOOLS-01](Tools/TOOLS-01.html) — FIAT4500専用の64GB保守ソフトウェア用USB
 - [FIAT4500 保守ツール利用ガイド](Tools/FIAT4500_Tools_Use_Guide.html) — 目的別の利用条件と配備状況
