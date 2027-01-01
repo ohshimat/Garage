@@ -14,11 +14,12 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 目的に応じて以下の原本を参照する．各文書の最新版を正とし，ここには手順の全文を重複して掲載しない．
 
-| 手順書 | 主な用途 | 検証状態（2026-12-25） |
+| 手順書 | 主な用途 | 検証状態（各文書参照） |
 |---|---|---|
 | [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.2．文書更新の反復実績あり．画像経路の再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了 |
 | [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
 | [System Migration SOP](Documents/SystemMigrationSOP.md) | PC間の研究環境移行，移行前整理，三段階の研究環境の再構築 | Ver.0.1．MousePro27からFIAT4500への適用は計画段階 |
+| [Reused SSD Deployment SOP](Documents/ReusedSSD_DeploymentSOP.md) | 中古SSDの受入・点検・保全・起動確認・再構成 | Ver.1.0（2027-01-01）．PITの初期点検まで実施，初期化以降未検証 |
 
 ### 作業目的から手順を探す
 
@@ -30,6 +31,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | Connectorの接続障害や転送失敗を切り分ける | [Workflow 第6節](Documents/ChatToGitHubWorkflow.md) |
 | システムイメージを保全し，復元を検証する | [System Backup SOP（S01–S09）](Documents/SystemBackupSOP.md) |
 | 新PCの受入・研究環境の移行・機能検証を行う | [System Migration SOP（M01–M11）](Documents/SystemMigrationSOP.md) |
+| 中古SSDをデータドライブへ転用する | [Reused SSD Deployment SOP](Documents/ReusedSSD_DeploymentSOP.md) |
 
 ## 2. 設計・運用方針と研究ノート
 

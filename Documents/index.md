@@ -14,6 +14,7 @@ title: "Documents"
 | [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.2，文書更新実績あり，画像経路再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了． |
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
+| [再利用SSD導入標準手順書 — PITの構築](ReusedSSD_DeploymentSOP.html) | Ver.1.0（2027-01-01）．中古SSDの個体識別・装着・起動制御・SMART・性能・データ確認・安全な初期化・再検査．FIAT4500で初期点検まで実施，初期化以降は未検証． |
 | [Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html) | ローカルユーザー作成・権限・プロファイル管理．Ver.1.4，ローカル先行の標準手順，FIAT4500の活動別アカウント運用・外部接続方針，共通Protocol・Harnessを記録．Windows 11 Home実機確認済み． |
 
 ## 設計原則・研究ノート
@@ -24,4 +25,4 @@ title: "Documents"
 
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．
 
-更新日：2026-12-29．
+更新日：2027-01-01．
