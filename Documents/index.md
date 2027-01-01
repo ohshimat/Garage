@@ -15,7 +15,8 @@ title: "Documents"
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
 | [三媒体相互保全計画](MutualBackupPlan.html) | Ver.0.1（2027-01-01）採用済み．SBK-02・03・04の配置・容量・検証・再開手順．複製未実施． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
-| [再利用SSD導入標準手順書 — PITの構築](ReusedSSD_DeploymentSOP.html) | Ver.1.0（2027-01-01）．中古SSDの個体識別・装着・起動制御・SMART・性能・データ確認・安全な初期化・再検査．FIAT4500で初期点検まで実施，初期化以降は未検証． |
+| [再利用SSD導入標準手順書 — PITの構築](ReusedSSD_DeploymentSOP.html) | Ver.1.1（2027-01-01）．FIAT4500基本受入完了，初期化後実測・再起動・未確認事項を追記． |
+| [基準媒体によるI/O検査標準手順](IOBenchmarkSOP.html) | Ver.1.0．BENCH-01／02を用いた接続経路比較，FIAT4500単独測定で実践． |
 | [Windowsでローカルアカウントを作る場合](WindowsAccountManagement.html) | ローカルユーザー作成・権限・プロファイル管理．Ver.1.4，ローカル先行の標準手順，FIAT4500の活動別アカウント運用・外部接続方針，共通Protocol・Harnessを記録．Windows 11 Home実機確認済み． |
 
 ## 設計原則・研究ノート

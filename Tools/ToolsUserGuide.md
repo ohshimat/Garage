@@ -195,3 +195,7 @@ TOOLSマスターから配備先へは，許諾確認済みのファイルを選
 改訂履歴：2026-12-31 v1.1 — Windowsメモリ診断とCHKDSKを目的別に追加．USB収録外のOS標準機能も案内対象とする．
 
 関連：[TOOLS-01](TOOLS-01.html) ／ [Rescue Kit](RescueKit.html) ／ [Storage Interface](StorageInterface.html)
+
+## 17. USB・カードリーダーの接続経路を比較したい（2027-01-01追記）
+
+[BENCH-01](BENCH-01.html)／[BENCH-02](BENCH-02.html)の同一個体を用い，CrystalDiskMarkの3回・1GiBで比較する．媒体の状態・接続位置・測定条件を保全．詳細：[基準媒体によるI/O検査標準手順](../Documents/IOBenchmarkSOP.html)．FIAT4500単独測定実践済み，同時負荷は未検証．

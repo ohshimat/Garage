@@ -16,7 +16,9 @@ title: "FIAT4500"
 - [整備手帳（公開用）](MaintenanceLog.html)
 - [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html)
 - [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 設備セットアップ完了までの保全計画（採用済み）
-- [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.0，初期点検実績と安全な再構成手順
+- [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.1，基本受入完了実績と安全な再構成手順
+- [I/O装備受入検査](IOAcceptance.html) — STW-3125・背面C・BENCH測定値・暫定採用
+- [Turbo支持構造検討](TurboMountPlan.html) — A2000両端支持・二段ワッシャー案（未実装）
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 - [活動適応型資源割当の実機試験計画](ResourceAllocationTestPlan.html) — 比較実験・計測・再現性（未実施）
 
@@ -25,6 +27,8 @@ title: "FIAT4500"
 ## 最新進捗（2027-01-01）
 
 P: PIT（LITE-ON 512GB，2018年入手・使用履歴不明の中古品）を認識．内蔵6ドライブのラベルを確認．SMART 95%，データエラー・エラーログ0，Unsafe Shutdowns 220回（再点検で増分0，原因不明）．CrystalDiskMarkのSEQ1M Q8T1は読込み3176.57／書込み1663.87 MB/s（3回・1GiB・使用率93%）．主要な旧データフォルダの確認では重要な保全対象なし．その後全ベーシックデータパーティション化・正常再起動・PIT認識・Unsafe Shutdowns増分0を使用者確認．初期化後SEQ1M Q8T1 R3201.35／W1664.16 MB/s，SMART 95%，長時間負荷・WinRE詳細未確認．Backup03D（ディスク増設完了版）作成・Verify成功．SBK-02の03A〜03D全4世代のVerify完了を使用者報告により確認．[SBK-02](../Tools/SBK-02.html)の正本追加は03Dで一区切りとし，[三媒体相互保全計画](../Documents/MutualBackupPlan.html)を採用．[再利用SSD導入標準手順書](../Documents/ReusedSSD_DeploymentSOP.html)に実測値と未実施工程を集約する．
+
+STW-3125前面パネルと背面増設Cを装着し，主要I/Oを受入検査．前面A3口・背面C高速，前面C低速，SD/TF動作確認．現構成を選択装備として暫定採用．[全測定値・切断試験](IOAcceptance.html) ／ [BENCH-01](../Tools/BENCH-01.html) ／ [BENCH-02](../Tools/BENCH-02.html)．A2000の無加工両端支持を検討中．A4500再装着・Turbo通電は未報告．
 
 ## 前日の進捗（2026-12-31）
 

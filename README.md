@@ -20,7 +20,8 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
 | [Triple-Media Mutual Backup Plan](Documents/MutualBackupPlan.md) | 設備整備段階の三媒体相互保全・再開手順 | Ver.0.1（2027-01-01）採用済み，複製未実施 |
 | [System Migration SOP](Documents/SystemMigrationSOP.md) | PC間の研究環境移行，移行前整理，三段階の研究環境の再構築 | Ver.0.1．MousePro27からFIAT4500への適用は計画段階 |
-| [Reused SSD Deployment SOP](Documents/ReusedSSD_DeploymentSOP.md) | 中古SSDの受入・点検・保全・起動確認・再構成 | Ver.1.0（2027-01-01）．PITの初期点検まで実施，初期化以降未検証 |
+| [Reused SSD Deployment SOP](Documents/ReusedSSD_DeploymentSOP.md) | 中古SSDの受入・点検・保全・起動確認・再構成 | Ver.1.1（2027-01-01）．PIT基本受入完了，個別手順・長時間負荷未確認 |
+| [I/O Benchmark SOP](Documents/IOBenchmarkSOP.md) | 基準媒体によるUSB・カードリーダー比較 | Ver.1.0．FIAT4500単独測定で実践 |
 
 ### 作業目的から手順を探す
 
@@ -97,3 +98,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 2026-12-31最終訂正：第3媒体は00起算のSBK-02（旧媒体表記SBK-03）とする．媒体番号とイメージ名は独立して管理する．使用者判断により既存Backup03A／03B／03Cのファイル名は変更せず，次回もBackup03Dとする．先に検討した02A〜02Dへのイメージ改番は採用しない．新しい第4媒体SBK-03ではBackup03から仕切り直す予定．媒体IDと実イメージ名の組で一意に識別する．作成日・検証結果・保存内容は変更しない．実ファイル名・保存先・物理ラベル・NFC URLは現物照合まで確認済みとみなさない．
 
 詳細：[SBK-02](Tools/SBK-02.md)．
+
+## 2027-01-01｜作業再開の基準点
+
+[FIAT4500 I/O受入検査](FIAT4500/IOAcceptance.md) ／ [BENCH-01](Tools/BENCH-01.md) ／ [BENCH-02](Tools/BENCH-02.md) ／ [Turbo支持構造検討](FIAT4500/TurboMountPlan.md) ／ [三媒体相互保全計画](Documents/MutualBackupPlan.md)．PIT基本受入・SBK-02全4世代Verify完了，I/O選択装備暫定採用．次期SBK-03・相互複製・A4500再装着・Turbo実装は残工程．

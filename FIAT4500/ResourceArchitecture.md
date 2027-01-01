@@ -89,3 +89,7 @@ COCKPITとPITの役割分けは記憶資源における実践であり，CPU・A
 ## 7．機能割当の比較実験（2026-12-31計画）
 
 同一サンドボックスの論理構造を維持して演算4構成・記憶4構成（最大16候補）を比較する．[実機試験計画](ResourceAllocationTestPlan.html)と[AI-MR_Bibleの研究計画](https://ohshimat.github.io/AI-MR_Bible/Engineering/Experiments/ActivityAdaptiveResourceAllocation.html)に，受入・統制・評価・再現性・記録の方法を整理した．未実施であり，実験結果ではない．
+
+## 8．2027-01-01｜基本受入と選択装備
+
+PIT基本受入完了・Backup03D作成Verify成功，実研究負荷は未検証．多機能パネル・増設Cの主要機能は[I/O受入検査](IOAcceptance.html)に記録．個々の端子の不足は機体全体の他の機能で補完し，選択装備は活動経験に応じて見直す．BENCH基準媒体による同一媒体・経路比較を標準化した．[A2000支持構造検討](TurboMountPlan.html)は物理実装案，二重AI・Turbo実運用未検証．

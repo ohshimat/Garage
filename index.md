@@ -15,9 +15,11 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 
 | 活動 | 現在の方針・状態 |
 |---|---|
-| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[03D作成・Verify成功](Tools/SBK-02.html)（2027-01-01，ディスク増設完了版）．M2_2 512GB PITの基本受入完了，公称30.512TB（長時間運用未検証）．多機能フロントパネル発注済み，取付後A4500再装着予定．2026-12-31の機体整備終了． |
-| [再利用SSD導入標準手順書（PIT）](Documents/ReusedSSD_DeploymentSOP.html) | 2027-01-01：P: PIT認識，SMART 95%，簡易性能測定・主要旧データ確認・再点検完了．初期化後読込み3201.35／書込み1664.16 MB/s（SEQ1M Q8T1）．全ベーシックデータパーティション化・正常再起動確認済み．詳細は整備手帳，SOP実践検証版の改訂は未完了． |
+| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[03D作成・Verify成功](Tools/SBK-02.html)（2027-01-01，ディスク増設完了版）．M2_2 512GB PITの基本受入完了，公称30.512TB（長時間運用未検証）．STW-3125多機能パネル・背面USB-C装着・主要I/O検査完了，暫定採用．A4500再装着予定． |
+| [再利用SSD導入標準手順書（PIT）](Documents/ReusedSSD_DeploymentSOP.html) | 2027-01-01：P: PIT認識，SMART 95%，簡易性能測定・主要旧データ確認・再点検完了．初期化後読込み3201.35／書込み1664.16 MB/s（SEQ1M Q8T1）．全ベーシックデータパーティション化・正常再起動確認済み．SOP Ver.1.1へ実績追記済み．長時間負荷・個別操作証跡は未確認． |
 | [三媒体相互保全計画](Documents/MutualBackupPlan.html) | 2027-01-01採用．SBK-02のBackup03D作成・Verify成功，ディスク増設完了版．SBK-02・03・04で相互保全（複製未実施）． |
+| [FIAT4500 I/O装備受入検査](FIAT4500/IOAcceptance.html) | USB-A3口・増設背面C高速，前面C低速，SD/TF動作確認．BENCH-01／02採用．残る端子・同時帯域未検証． |
+| [Turbo支持構造検討](FIAT4500/TurboMountPlan.html) | A2000両端2穴・M2ネジ・二段ワッシャー案．無加工・復帰可能な支持を検討，未実装． |
 | [MousePro27復旧診断](MousePro27/) | CPUファン回転，映像・ディスクアクセス・UEFI表示なし．非破壊診断で改善なし．A4500はFIAT4500に維持し，独立診断を2027年へ継続． |
 | [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GB初期検証済み．30cmライザー先行接続，A2000搭載・96GB試験は未検証． |
 | [異種研究機ネットワーク](Documents/ResearchProgress.html) | OS・GPUの相違を吸収する連携機構を構想．統合検証は未実施． |
@@ -58,6 +60,9 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [三媒体相互保全計画](Documents/MutualBackupPlan.html) — 採用済みの配置計画
 - [Recovery Media（保全世代一覧）](Tools/RecoveryMedia.html)
 - [TOOLS-01](Tools/TOOLS-01.html) — FIAT4500専用の64GB保守ソフトウェア用USB
+- [BENCH-01](Tools/BENCH-01.html) — USB-A/C性能比較基準SSD
+- [BENCH-02](Tools/BENCH-02.html) — SD/TF性能比較基準microSD
+- [I/O検査標準手順](Documents/IOBenchmarkSOP.html)
 - [FIAT4500 保守ツール利用ガイド](Tools/FIAT4500_Tools_Use_Guide.html) — 目的別の利用条件と配備状況
 - [Preservation](Preservation/) — 動態保存
 - [Documents](Documents/) — 標準手順・設計原則・技術文書
