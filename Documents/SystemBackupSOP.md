@@ -90,4 +90,8 @@ FIAT4500のWindows初期設定後に[SBK-01](../Tools/SBK-01.html)を作成．Ve
 
 ### 2027-01-01｜03CのVerify完了追記
 
-使用者報告により03CもVerify完了．現時点のSBK-02は03A・03C・03DのVerify成功報告あり，03BのみVerify未報告．詳細は[SBK-02](../Tools/SBK-02.html)を参照．
+使用者報告により03CもVerify完了．現時点のSBK-02は03A・03C・03DのVerify成功報告あり，03Bのみ当時Verify未報告（下記追記で更新）．詳細は[SBK-02](../Tools/SBK-02.html)を参照．
+
+### 2027-01-01｜03BのVerify済み報告・全4世代確認
+
+使用者の追加報告によりSBK-02の03A〜03D全4世代の作成・Verify完了を確認．複製照合と実復元は別工程．[三媒体相互保全計画](MutualBackupPlan.html)の再開チェックを更新した．
