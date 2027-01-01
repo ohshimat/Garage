@@ -495,3 +495,9 @@ A2000 12GB採用確定．背面USB-C用Type-Eケーブル調達方針・空き�
 P: PITを認識し，C: COCKPIT／D: DOCK／E: EMBASSY／F: FIELD／G: GARAGE／P: PITの全内蔵ラベルを確認．LITE-ON CA3-8D512-Q11 512GB（2018年入手，使用履歴不明の中古再利用品）．初回SMART 95%・43℃・使用1510h，再点検95%・50℃・1511h．Unsafe Shutdowns 220回（原因不明，増分0），Critical Warning・データエラー・エラーログ・温度超過時間0．CrystalDiskMark 9.0.4 x64，3回・1GiB・使用率93%：SEQ1M Q8T1 Read 3176.57／Write 1663.87 MB/s．主要旧データフォルダ確認で重要な保全対象なし（退避コピーなし）．ディスクの管理でCOCKPITとPIT双方にEFI・回復パーティションを確認．現行OS・EFI・WinRE依存性の確認，初期化・再測定・長時間負荷は未完了．
 
 詳細な実測値・条件・安全ゲート・来歴の記録原則は[再利用SSD導入標準手順書 Ver.1.0](../Documents/ReusedSSD_DeploymentSOP.html)を参照する．推察を来歴として記録せず，点検結果から独立に判断できるようにする．
+
+## 2027-01-01｜PIT基本受入完了・Backup03D作成・Verify成功
+
+PITは全ベーシックデータパーティション化（使用者報告），CrystalDiskMark 9.0.4 x64・3回・1GiB・使用率0%（0/477GiB）：SEQ1M Q8T1 R3201.35/W1664.16，Q1T1 R2352.83/W1663.00，RND4K Q32T1 R882.79/W779.48，Q1T1 R47.45/W194.19 MB/s．初期化後SMART 95%・49℃・総読8666GB/書6953GB・1512h・751回（再起動前），Unsafe220，予備領域100%・しきい値50%・使用率5%，Critical Warning・データエラー・エラーログ・温度超過時間0．正常再起動でCOCKPIT起動，PIT認識，Unsafe220不変を使用者確認．基本受入完了．初期化の具体コマンド・最終GPT/NTFS確認・WinRE詳細・長時間負荷は未確認．
+
+[SBK-02](../Tools/SBK-02.html)のBackup03Dはディスク増設完了版（64GB・内蔵6台公称30.512TB，PIT基本受入完了，後続装備前）．作成・Verify成功を使用者報告．03D追加前の3イメージで約124GB使用，追加後容量・所要時間・領域別検証・実復元未確認．物理ラベル「SBK 02」を写真確認．容量不足ではなく整備段階で区分し，後続装備は別媒体へ．[三媒体相互保全計画](../Documents/MutualBackupPlan.html)採用．複製未実施．再利用SSD手順書Ver.1.1への詳細反映は別工程．

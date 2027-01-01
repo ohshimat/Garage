@@ -19,7 +19,8 @@ title: "Tools"
 - [RESC-01](RESC-01.html) — 32GB Rescuezilla専用起動USBの個別記録（NFC参照先）
 - [SBK-00](SBK-00.html) — FIAT4500 Backup 00専用HDD（NFC参照先）
 - [SBK-01](SBK-01.html) — FIAT4500 Backup 01専用HDD（NFC参照先）
-- [SBK-02](SBK-02.html) — 段階別保全実績・計画（03A〜03D案，旧SBK-03）
+- [SBK-02](SBK-02.html) — 03A〜03D，ディスク増設完了版03D作成・Verify成功（NFC参照先）
+- [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 採用済み，複製未実施
 - [TOOLS-01](TOOLS-01.html) — 64GB USB 3.0保守ソフトウェア用USBの個別記録（NFC参照先）
 
 - [TOOLS User Guide](ToolsUserGuide.html) — 目的別利用ガイド・利用できる条件・基本手順
@@ -30,4 +31,4 @@ title: "Tools"
 
 共通装備，携行セット，機体別装備の配備レベルを区別する．保守ソフトウェアを各機体に一律インストールしない．
 
-更新日：2026-12-31．
+更新日：2027-01-01．
