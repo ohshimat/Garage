@@ -106,3 +106,7 @@ MousePro27_Migration/
 移行で得たExperienceを本SOPおよび研究環境の構造へ還元する．
 
 関連：[System Backup SOP](SystemBackupSOP.html) ／ [Design Principles](DesignPrinciples.html) ／ [FIAT4500 整備手帳](../FIAT4500/MaintenanceLog.html)
+
+## 2027-01-01夜｜保守資産の継承実例
+
+旧MousePro27の1TB HDDはFIAT4500のD:DOCKとして移設済みであることを使用者確認．TOOLSマスター原本も同媒体に残存していた．旧PCが起動不能でもデータ媒体の移設で保守資産を回収できた．G: GARAGEへのVerify付きコピー・構成とSoftwareInventory照合・E: EMBASSY保全を計画．確認完了まで旧原本を削除しない．USBへの追加配備は利用許諾の確認済み範囲に限定する．実際のコピー・保全完了は未報告．[TOOLS-01](../Tools/TOOLS-01.html)参照．

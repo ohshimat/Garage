@@ -135,3 +135,7 @@ permalink: /Tools/FIAT4500_Tools_Use_Guide.html
 ## 2026-12-31追記：機体上の動作実績
 
 [整備手帳](../FIAT4500/MaintenanceLog.html)ではCrystalDiskInfo・CrystalDiskMark・CPU-Z・Windowsメモリ診断等の実機利用実績を確認できる．USBからの直接実行・全ソフトの動作試験とは区別する．初期配備情報は[TOOLS-01](TOOLS-01.html)を参照し，現行媒体との照合を継続する．
+
+## 2027-01-01夜｜実機での利用確認とGPU-Z
+
+TOOLS-01にはHardwareフォルダなし（現物写真）．GPU-ZはUSB未配備．旧MousePro27の1TB HDD＝現D:DOCK上のTOOLS原本発見後，GPU-Z2.72.0をFIAT4500で実行し，A4500のPCIe・センサー検査を行った（絶対起動パス未確認）．Windowsデバイスマネージャーによる認識診断も実践．CrystalDiskInfo／MarkはPIT・BENCH等で実機使用済み．G:への原本移行・USB追加配備は未報告であり，ライセンス条件は従来どおり維持する．[A4500受入検査](../FIAT4500/A4500Acceptance.html)．

@@ -5,7 +5,7 @@ title: "FIAT4500 — 仕様"
 
 # FIAT4500 — 仕様
 
-| 項目 | 実装・予定構成（2027-01-01） |
+| 項目 | 実装・予定構成（2027-01-02未明） |
 |---|---|
 | ベース | Sycom Radiant VX3100B760/D4 |
 | 筐体 | Fractal Design CORE 1550S Black |
@@ -13,7 +13,7 @@ title: "FIAT4500 — 仕様"
 | CPU | Core i7-14700 |
 | 冷却 | Noctua NH-U12S redux |
 | メモリ | Samsung DDR4-3200 32GB×2（64GB），デュアルチャネル・初期受入試験合格．96GBは未試験 |
-| GPU | RTX A4500 20GB（物理搭載歴あり，整備のため一時取り外し中．再装着・動作確認待ち）＋RTX A2000 12GB（Turbo採用仕様確定，装着・動作未検証） |
+| GPU | RTX A4500 20GB（再装着・認識・映像・621.47 WHQL・Gen4 x16・簡易描画確認，側板開放負荷159.4W／61.5℃．側板閉鎖・長時間未検証）＋RTX A2000 12GB（Turbo採用仕様確定，装着・動作未検証） |
 | SSD | Crucial P310 1TB（M2_1・C:）＋LITE-ON CA3-8D512-Q11 512GB（M2_2・P: PIT，SMART95%，基本受入完了） |
 | HDD | 1TB（D:）＋8TB×2（E:・F:）＋12TB（G:）＝29TB．M2_2認識時点の公称総容量30.512TB |
 | SATA | MB直結3台，拡張カード経由HDD1台・光学ドライブ1台，予備1ポート．正式配線後のHDD4台SMART・光学Blu-ray読取り試験合格（2026-12-31）．光学書込み・負荷時検証は未確認 |
@@ -32,3 +32,5 @@ Micro ATXと汎用部品を採用し，既存のDDR4とGPUを活用する．性�
 増設・移設の詳細は[構成計画](Configuration.html)を参照する．96GB構成の混在動作は未検証．
 
 機能分担・ストレージ名称・二重AIの物理実装構想：[機能分担アーキテクチャ](ResourceArchitecture.html)．
+
+[A4500受入検査・全センサー値・1月2日朝の再開手順](A4500Acceptance.html)．標準構成の基本動作確認済み，研究負荷・Turbo未検証．

@@ -138,7 +138,7 @@ CPU，マザーボード，Memory，SPDの各画面から型式，容量，規�
 
 ## 12. GPUの仕様・VRAM・接続状態を確認したい
 
-**GPU-Z 2.72.0** — `Hardware/GPU-Z/`．[公式配布元](https://www.techpowerup.com/gpuz/)
+**GPU-Z 2.72.0** — マスター相対パス `Hardware/GPU-Z/`（TOOLS-01には未配備，2027-01-01現物確認）．[公式配布元](https://www.techpowerup.com/gpuz/)
 
 使用条件：公式案内に基づく個人・商用の無償利用を候補とする．自宅・大学での利用と第三者への配布を区別し，共用USBへの収録・貸与は許諾確認後に行う．
 
@@ -199,3 +199,7 @@ TOOLSマスターから配備先へは，許諾確認済みのファイルを選
 ## 17. USB・カードリーダーの接続経路を比較したい（2027-01-01追記）
 
 [BENCH-01](BENCH-01.html)／[BENCH-02](BENCH-02.html)の同一個体を用い，CrystalDiskMarkの3回・1GiBで比較する．媒体の状態・接続位置・測定条件を保全．詳細：[基準媒体によるI/O検査標準手順](../Documents/IOBenchmarkSOP.html)．FIAT4500単独測定実践済み，同時負荷は未検証．
+
+## 2027-01-01夜｜原本回収と利用先の区別
+
+旧MousePro27 D:のマスターは現FIAT4500 D:DOCKに残存を使用者確認．原本候補 D:\\Garage\\TOOLS を確認するよう案内した後，発見報告あり．厳密な絶対パスは未撮影．G:\\Garage\\TOOLS へのVerify付きコピーを計画，完了未報告．E:保全・TOOLS-01差分配備は許諾確認後．GPU-Z2.72.0はFIAT4500で実行確認済み（[A4500受入検査](../FIAT4500/A4500Acceptance.html)）．USB上のパスとマスター相対パスを区別し，原本を削除する前に新原本と保全を確認する．

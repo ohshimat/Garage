@@ -93,3 +93,7 @@ TOOLS-01は通常のデータ用USBとして保守ソフトウェア・ISO原本
 ### 2026-12-31追記：実機利用記録との区別
 
 [FIAT4500整備手帳](../FIAT4500/MaintenanceLog.html)にCrystalDiskInfo・CrystalDiskMark・CPU-Z等の実機利用結果が記録されている．これは機体上での動作実績であり，TOOLS-01から直接実行したことや現在のUSB全収録内容を証明しない．初期9件の収録・照合記録は維持し，現行媒体と利用経路は別途照合する．
+
+## 2027-01-01夜｜現物とマスターの照合
+
+使用者提示のH: TOOLS直下にはBootMedia，DataRecovery，FileManagement，Storageの4フォルダがあり，Hardwareはなかった．GPU-ZはUSB未配備．旧MousePro27の1TB HDD＝現FIAT4500 D:DOCKにマスター原本が残存することを使用者確認．従来記録の相対パスはマスター用である．GPU-Z2.72.0のFIAT4500上での実行を確認したが絶対起動パス未確認．G: GARAGEへのVerifyコピー，E: EMBASSY保全，USBへの追加配備は未報告．利用許諾・配備条件の確認を継続し，未配備のツールを配備済みとみなさない．

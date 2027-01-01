@@ -17,6 +17,7 @@ title: "FIAT4500"
 - [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html)
 - [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 設備セットアップ完了までの保全計画（採用済み）
 - [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.1，基本受入完了実績と安全な再構成手順
+- [A4500受入検査・元旦整備の締め](A4500Acceptance.html) — 物理復旧・621.47・Gen4 x16・温度電力・1月2日朝の再開
 - [I/O装備受入検査](IOAcceptance.html) — STW-3125・背面C・BENCH測定値・暫定採用
 - [Turbo支持構造検討](TurboMountPlan.html) — A2000両端支持・二段ワッシャー案（未実装）
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
@@ -24,11 +25,15 @@ title: "FIAT4500"
 
 2026-12-29時点の履歴：ベース機受入済み．Rescuezilla外部起動・[Backup 00（SBK-00）](../Tools/SBK-00.html)作成と対応範囲検証が完了．初期設定再開障害（defaultuser0）をシステムの復元により解消し，Windows初期設定を再開．[Backup 01（SBK-01）](../Tools/SBK-01.html)を作成し，対応範囲のイメージ検証に成功（3分）．認証・更新・通常再起動の最終確認と実復元試験は未確認．詳細は[SBK-00の復元時注意](../Tools/SBK-00.html)と[整備手帳](MaintenanceLog.html)を参照．64GB標準構成を確立した後に96GBを試験する．A2000の追加搭載可否を確認し，搭載できない場合はRX7での活用を検討する．当時は未実施・未検証．
 
-## 最新進捗（2027-01-01）
+## 最新進捗（2027-01-01夜〜02未明）
+
+A4500再装着・映像・Windows認識復旧，NVIDIA 621.47更新，GPU-ZでVRAM20GB・Gen4 x16・簡易描画確認．アイドル31.8℃／9.7W，側板開放負荷61.5℃／159.4W．標準構成の基本動作確認済み．[受入検査と1月2日朝の再開手順](A4500Acceptance.html)．TOOLS原本は現D:DOCKで発見，G:移行・E:保全未確認．
+
+## 2027-01-01の日中進捗
 
 P: PIT（LITE-ON 512GB，2018年入手・使用履歴不明の中古品）を認識．内蔵6ドライブのラベルを確認．SMART 95%，データエラー・エラーログ0，Unsafe Shutdowns 220回（再点検で増分0，原因不明）．CrystalDiskMarkのSEQ1M Q8T1は読込み3176.57／書込み1663.87 MB/s（3回・1GiB・使用率93%）．主要な旧データフォルダの確認では重要な保全対象なし．その後全ベーシックデータパーティション化・正常再起動・PIT認識・Unsafe Shutdowns増分0を使用者確認．初期化後SEQ1M Q8T1 R3201.35／W1664.16 MB/s，SMART 95%，長時間負荷・WinRE詳細未確認．Backup03D（ディスク増設完了版）作成・Verify成功．SBK-02の03A〜03D全4世代のVerify完了を使用者報告により確認．[SBK-02](../Tools/SBK-02.html)の正本追加は03Dで一区切りとし，[三媒体相互保全計画](../Documents/MutualBackupPlan.html)を採用．[再利用SSD導入標準手順書](../Documents/ReusedSSD_DeploymentSOP.html)に実測値と未実施工程を集約する．
 
-STW-3125前面パネルと背面増設Cを装着し，主要I/Oを受入検査．前面A3口・背面C高速，前面C低速，SD/TF動作確認．現構成を選択装備として暫定採用．[全測定値・切断試験](IOAcceptance.html) ／ [BENCH-01](../Tools/BENCH-01.html) ／ [BENCH-02](../Tools/BENCH-02.html)．A2000の無加工両端支持を検討中．A4500再装着・Turbo通電は未報告．
+STW-3125前面パネルと背面増設Cを装着し，主要I/Oを受入検査．前面A3口・背面C高速，前面C低速，SD/TF動作確認．現構成を選択装備として暫定採用．[全測定値・切断試験](IOAcceptance.html) ／ [BENCH-01](../Tools/BENCH-01.html) ／ [BENCH-02](../Tools/BENCH-02.html)．A2000の無加工両端支持を検討中．A4500は夜に再装着・基本動作確認済み．Turbo通電は未実施．
 
 ## 前日の進捗（2026-12-31）
 

@@ -102,3 +102,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 ## 2027-01-01｜作業再開の基準点
 
 [FIAT4500 I/O受入検査](FIAT4500/IOAcceptance.md) ／ [BENCH-01](Tools/BENCH-01.md) ／ [BENCH-02](Tools/BENCH-02.md) ／ [Turbo支持構造検討](FIAT4500/TurboMountPlan.md) ／ [三媒体相互保全計画](Documents/MutualBackupPlan.md)．PIT基本受入・SBK-02全4世代Verify完了，I/O選択装備暫定採用．次期SBK-03・相互複製・A4500再装着・Turbo実装は残工程．
+
+## 2027-01-02未明｜元旦整備の締め・朝の再開
+
+[A4500受入検査](FIAT4500/A4500Acceptance.md)を再開の基準点とする．PCIe再挿入後認識・映像，621.47，Gen4 x16，簡易描画，側板開放の温度電力測定まで完了．1月2日朝に側板閉鎖比較・必要な負荷試験・次期SBK-03保全へ．TOOLS原本はD:DOCKに残存確認，G:への移行・E:保全・追加配備未報告．A2000・96GB・相互複製は別工程．
