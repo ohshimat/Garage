@@ -40,7 +40,7 @@ function Check-Path([string]$path) {
 }
 function Rel([string]$p) {
     $p = $p.Replace('/','\')
-    if (-not $p -or $p -match '[:*?"<>|]' -or $p.StartsWith('\')) { throw "Invalid relative path: $p" }
+    if (-not $p -or $p -match '[:*?"<>|\[\]]' -or $p.StartsWith('\')) { throw "Invalid relative path: $p" }
     foreach ($part in $p.Split('\')) {
         if (-not $part -or $part -eq '.' -or $part -eq '..' -or $part.EndsWith('.') -or $part.EndsWith(' ')) { throw "Invalid path segment: $p" }
     }
@@ -57,7 +57,7 @@ function Add-File([string]$rel) {
 function Add-Tree([string]$path) {
     Check-Path $path
     if (-not (Test-Path -LiteralPath $path -PathType Container)) { throw "Approved directory missing: $path" }
-    foreach ($item in Get-ChildItem -LiteralPath $path -Force) {
+    foreach ($item in (Get-ChildItem -LiteralPath $path -Force)) {
         if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Reparse point refused: $($item.FullName)" }
         if ($item.PSIsContainer) { Add-Tree $item.FullName }
         else { Add-File $item.FullName.Substring($master.Length+1) }
@@ -65,7 +65,7 @@ function Add-Tree([string]$path) {
 }
 Check-Path $master
 $target = Get-Target
-$target | Select-Object Label,Disk,Model,Size,Free | Format-List | Out-Host
+$target | Select-Object Label,Disk,Model,Size,Serial,Free | Format-List | Out-Host
 $manifest = Join-Path $master 'tools01_manifest.csv'
 Check-Path $manifest
 $rows = @(Import-Csv -LiteralPath $manifest)
@@ -80,7 +80,7 @@ foreach ($row in $rows) {
     }
 }
 # Link-only entries do not deploy unapproved software or create empty tool directories.
-foreach ($row in $rows | Where-Object Mode -eq 'Link') {
+foreach ($row in ($rows | Where-Object Mode -eq 'Link')) {
     $rel = Rel $row.Path
     if ([IO.Path]::GetExtension($rel) -ine '.url') { throw "Link must be .url: $rel" }
     $parent = Split-Path $rel -Parent
