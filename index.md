@@ -71,3 +71,5 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [README（手順総覧・共同作業の再開）](https://github.com/ohshimat/Garage/blob/main/README.md)
 
 更新日：2027-01-02
+
+- [GCTT — Garage GPU受入検査ツール](Tools/GCTT.html) ／ [A2000実証結果・監視グラフ](FIAT4500/GCTTPilot.html)

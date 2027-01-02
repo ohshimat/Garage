@@ -28,3 +28,5 @@ title: "Documents"
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．
 
 更新日：2027-01-01．
+
+- [GPU受入検査標準手順](GPUAcceptanceSOP.html) — 個別GPU・監視・CUDA転送

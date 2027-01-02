@@ -65,6 +65,7 @@ TOOLS/
 ├── Hardware/
 │   ├── CPU-Z/
 │   ├── GPU-Z/
+│   ├── GCTT/1.0/
 │   └── HWiNFO/
 ├── System/
 │   └── Sysinternals/
@@ -99,3 +100,7 @@ TOOLS-01は通常のデータ用USBとして保守ソフトウェア・ISO原本
 使用者提示のH: TOOLS直下にはBootMedia，DataRecovery，FileManagement，Storageの4フォルダがあり，Hardwareはなかった．GPU-ZはUSB未配備．旧MousePro27の1TB HDD＝現FIAT4500 D:DOCKにマスター原本が残存することを使用者確認．従来記録の相対パスはマスター用である．GPU-Z2.72.0のFIAT4500上での実行を確認したが絶対起動パス未確認．G: GARAGEへのVerifyコピー，E: EMBASSY保全，USBへの追加配備は未報告．利用許諾・配備条件の確認を継続し，未配備のツールを配備済みとみなさない．
 
 2027-01-02追記：携行時の管理先として[PIT KIT-01](PIT-KIT-01.html)を登録．個別管理ID・NFC・配備条件は維持する．実収納の照合は未確認．
+
+## 2027-01-02｜GCTT追加配備
+
+使用者がTOOLS-01への追加を指定．[GCTT Ver.1.0](GCTT.html)のGPU-Inventory.ps1，GPU-Monitor.ps1，GCTT.ps1を `Hardware/GCTT/1.0/` に配備する．GitHubにソース登録，原型実機検証済み・配布版再試験待ち．実USB・ローカルマスターへの複製・ハッシュ照合・SoftwareInventory.csv追記は未確認．既存9件の配備記録は維持．GPU-Z本体は同梱しない．

@@ -139,3 +139,7 @@ permalink: /Tools/FIAT4500_Tools_Use_Guide.html
 ## 2027-01-01夜｜実機での利用確認とGPU-Z
 
 TOOLS-01にはHardwareフォルダなし（現物写真）．GPU-ZはUSB未配備．旧MousePro27の1TB HDD＝現D:DOCK上のTOOLS原本発見後，GPU-Z2.72.0をFIAT4500で実行し，A4500のPCIe・センサー検査を行った（絶対起動パス未確認）．Windowsデバイスマネージャーによる認識診断も実践．CrystalDiskInfo／MarkはPIT・BENCH等で実機使用済み．G:への原本移行・USB追加配備は未報告であり，ライセンス条件は従来どおり維持する．[A4500受入検査](../FIAT4500/A4500Acceptance.html)．
+
+## 2027-01-02｜Garage独自GPU検査ツール
+
+[GCTT](GCTT.html)をTOOLS-01追加配備対象とする（使用者指定）．GPU一覧・監視ログ・個別CUDA転送検査をPowerShellで実施．GPU-Z本体・CUDA Toolkit・Pythonを同梱しない．実USB配備・配布版実行未確認．

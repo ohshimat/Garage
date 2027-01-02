@@ -28,6 +28,8 @@ title: "Tools"
 - [BENCH-02](BENCH-02.html) — SD/TF基準microSD（NFC参照先）
 - [I/O検査標準手順](../Documents/IOBenchmarkSOP.html) — 同一媒体による経路比較
 
+- [GCTT — GPU受入検査ツール](GCTT.html) — GPU一覧・監視CSV・CUDA転送検証
+- [GPU受入検査SOP](../Documents/GPUAcceptanceSOP.html)
 - [TOOLS User Guide](ToolsUserGuide.html) — 目的別利用ガイド・利用できる条件・基本手順
 - [FIAT4500 保守ツール利用ガイド](FIAT4500_Tools_Use_Guide.html) — USB配備済み・機体で直接取得・条件付き・別用途の区分
 - [TOOLS Software Update SOP](SoftwareUpdateSOP.html) — ソフトウェア更新標準手順・アカリへの定型依頼文

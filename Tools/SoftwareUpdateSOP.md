@@ -71,3 +71,7 @@ Version 1.1｜2026-12-27
 利用ガイド・台帳・依頼文は相互に整合させる．権限のある実行環境で作業し，アクセスできない場合は操作済みと報告しない．認証情報やライセンスキーは公開文書に含めない．
 
 関連：[TOOLS User Guide](ToolsUserGuide.html) ／ [TOOLS-01](TOOLS-01.html) ／ [Rescue Kit](RescueKit.html)
+
+## 2027-01-02｜独自開発ツールの管理
+
+[GCTT](GCTT.html)のような独自ツールもソース・版・実証結果・変更内容を分離し，原型検証と配布版検証を区別する．ローカル・USBコピーをSHA-256で照合し，現物のSoftwareInventory.csvへ追記する．GitHub登録だけでUSB配備完了としない．

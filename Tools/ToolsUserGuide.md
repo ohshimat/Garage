@@ -203,3 +203,7 @@ TOOLSマスターから配備先へは，許諾確認済みのファイルを選
 ## 2027-01-01夜｜原本回収と利用先の区別
 
 旧MousePro27 D:のマスターは現FIAT4500 D:DOCKに残存を使用者確認．原本候補 D:\\Garage\\TOOLS を確認するよう案内した後，発見報告あり．厳密な絶対パスは未撮影．G:\\Garage\\TOOLS へのVerify付きコピーを計画，完了未報告．E:保全・TOOLS-01差分配備は許諾確認後．GPU-Z2.72.0はFIAT4500で実行確認済み（[A4500受入検査](../FIAT4500/A4500Acceptance.html)）．USB上のパスとマスター相対パスを区別し，原本を削除する前に新原本と保全を確認する．
+
+## 2027-01-02追記｜GPUの個別認識・監視・転送を検証したい
+
+[GCTT Ver.1.0](GCTT.html) — `Hardware/GCTT/1.0/`．GPU-Inventory.ps1，GPU-Monitor.ps1（任意CSV保存），GCTT.ps1．NVIDIA-SMIとCUDA Driver APIを使用．原型はA2000で実機成功，配布版未再試験．[GPU受入検査SOP](../Documents/GPUAcceptanceSOP.html)．

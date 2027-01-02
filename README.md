@@ -114,3 +114,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 ## 2027-01-02｜携帯整備メディアキット
 
 [PIT KIT-01](Tools/PIT-KIT-01.md)を登録．RESC・TOOLS・BENCHを個体管理したまま一つの携行単位として管理する．NFC固定URL：https://ohshimat.github.io/Garage/Tools/PIT-KIT-01.html ．ケース・ラベル確認済み，2027-01-02 NFCラベル完了（使用者報告）．実収納・実読取り試験は未報告．
+
+## 2027-01-02｜Garage独自GPU受入検査ツール
+
+[GCTT Ver.1.0](Tools/GCTT.md)を登録．一覧・監視・CUDA転送のPowerShellスクリプトと[GPU受入検査SOP](Documents/GPUAcceptanceSOP.md)，[A2000実証記録](FIAT4500/GCTTPilot.md)を保全．TOOLS-01配備指定済み，実媒体コピー・配布版実行未確認．
