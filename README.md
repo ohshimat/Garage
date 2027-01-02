@@ -123,3 +123,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 ## 2027-01-02｜無劣化バイナリ分割保全
 
 [Binary Asset Transfer SOP Ver.1.0](Documents/BinaryAssetTransferSOP.md)と[binary_archive.py](Documents/scripts/binary_archive.py)を登録．[Interceptor原本](FIAT4500/manual/interceptor/README.md)の実証から一般化．GitHub接続正常・一括転送失敗を切り分け，全12片照合成功．ローカル分割・復元・破損・競合試験済み．外部中継は既定とせず承認済み例外経路とする．
+
+## 2027-01-02夜｜SBK-03 Turboシステム保全
+
+[SBK-03](Tools/SBK-03.md)に `FIAT4500_Backup03Turbo_20270102` 作成・Verify完了（使用者報告），物理ラベル写真確認．NFC固定URL：https://ohshimat.github.io/Garage/Tools/SBK-03.html ．旧媒体SBK-02との識別を維持．相互複製・実復元未確認．
