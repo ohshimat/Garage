@@ -110,3 +110,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 ## 2027-01-02｜Normal冬季冷却試験完了
 
 [A4500受入検査 Ver.1.1](FIAT4500/A4500Acceptance.md)第7節に全センサー値・SVGグラフ2点・測定点CSVを登録．Standardの呼称をNormalへ変更．冬季側板閉鎖・追加ファンなしで簡易負荷およびアイドル復帰確認済み．夏季・最大負荷・Turboは別途検証．次期SBK-03保全へ．
+
+## 2027-01-02｜携帯整備メディアキット
+
+[PIT KIT-01](Tools/PIT-KIT-01.md)を登録．RESC・TOOLS・BENCHを個体管理したまま一つの携行単位として管理する．NFC固定URL：https://ohshimat.github.io/Garage/Tools/PIT-KIT-01.html ．ケース・ラベル確認済み，実収納・NFC書込み読取りは未確認．

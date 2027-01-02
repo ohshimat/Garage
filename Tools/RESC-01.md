@@ -56,3 +56,5 @@ FIAT4500のF11 Boot Menuで `UEFI: Sony Storage Media 1.00, Partition 2` を選�
 関連：[Recovery Media](RecoveryMedia.html) ／ [Rescue Kit](RescueKit.html) ／ [System Backup SOP](../Documents/SystemBackupSOP.html)
 
 更新日：2026-12-28．
+
+2027-01-02追記：携行時の管理先として[PIT KIT-01](PIT-KIT-01.html)を登録．個別管理ID・NFC・配備条件は維持する．実収納の照合は未確認．

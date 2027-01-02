@@ -41,3 +41,5 @@ CrystalDiskMark 9.0.4 x64 [Admin]，3回・1GiB，MB/s，R/W＝Read/Write． 使
 追加再測定・切断・背面標準Cの結果は同受入検査を参照．USB規格そのものの最大性能を計測する機器ではなく，同一個体を用いて接続経路を相対比較する基準媒体とする．媒体の状態・キャッシュ・温度・使用率・OS等の差を記録する．
 
 関連：[I/O検査標準手順](../Documents/IOBenchmarkSOP.html) ／ [BENCH-02](BENCH-02.html)．
+
+2027-01-02追記：携行時の管理先として[PIT KIT-01](PIT-KIT-01.html)を登録．個別管理ID・NFC・配備条件は維持する．実収納の照合は未確認．

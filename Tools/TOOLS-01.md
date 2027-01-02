@@ -97,3 +97,5 @@ TOOLS-01は通常のデータ用USBとして保守ソフトウェア・ISO原本
 ## 2027-01-01夜｜現物とマスターの照合
 
 使用者提示のH: TOOLS直下にはBootMedia，DataRecovery，FileManagement，Storageの4フォルダがあり，Hardwareはなかった．GPU-ZはUSB未配備．旧MousePro27の1TB HDD＝現FIAT4500 D:DOCKにマスター原本が残存することを使用者確認．従来記録の相対パスはマスター用である．GPU-Z2.72.0のFIAT4500上での実行を確認したが絶対起動パス未確認．G: GARAGEへのVerifyコピー，E: EMBASSY保全，USBへの追加配備は未報告．利用許諾・配備条件の確認を継続し，未配備のツールを配備済みとみなさない．
+
+2027-01-02追記：携行時の管理先として[PIT KIT-01](PIT-KIT-01.html)を登録．個別管理ID・NFC・配備条件は維持する．実収納の照合は未確認．

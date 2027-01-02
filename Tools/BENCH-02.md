@@ -33,3 +33,5 @@ title: "BENCH-02 — SD／microSD基準媒体"
 FIAT4500で両経路の認識・読み書き確認．USB_3_4切断時にTF認識せず．再接続後のTF回復は明示報告なし．詳細：[I/O装備受入検査](../FIAT4500/IOAcceptance.html)．
 
 関連：[I/O検査標準手順](../Documents/IOBenchmarkSOP.html) ／ [BENCH-01](BENCH-01.html)．
+
+2027-01-02追記：携行時の管理先として[PIT KIT-01](PIT-KIT-01.html)を登録．個別管理ID・NFC・配備条件は維持する．実収納の照合は未確認．

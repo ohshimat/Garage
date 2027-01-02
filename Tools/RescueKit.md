@@ -78,3 +78,7 @@ title: "Rescue Kit"
 正式なシステム保全・復旧工程は[System Backup SOP](../Documents/SystemBackupSOP.html)に従う．本ページは配備・準備台帳であり，復旧実証済みを意味しない．
 
 更新日：2026-12-31．
+
+## 2027-01-02｜小型メディアの携行管理
+
+[PIT KIT-01](PIT-KIT-01.html)を登録．RESC-01，TOOLS-01，BENCH-01／02を初期管理対象とする．キットは携行単位，Rescue Kitは機能・配備台帳として区別し，各媒体の個別管理を維持する．

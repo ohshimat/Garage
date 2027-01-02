@@ -53,6 +53,7 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 ## Shared assets
 
 - [Tools](Tools/) — 共通整備資産
+- [PIT KIT-01](Tools/PIT-KIT-01.html) — RESC・TOOLS・BENCHの小型整備メディア携行キット（NFC参照先）
 - [Rescue Kit](Tools/RescueKit.html) — 共通レスキューキットの準備台帳
 - [RESC-01](Tools/RESC-01.html) — NFC付き32GBレスキューUSB
 - [SBK-00](Tools/SBK-00.html) — FIAT4500の初期設定前システム保全媒体
