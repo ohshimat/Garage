@@ -19,7 +19,7 @@ title: "FIAT4500 — 仕様"
 | SATA | MB直結3台，拡張カード経由HDD1台・光学ドライブ1台，予備1ポート．正式配線後のHDD4台SMART・光学Blu-ray読取り試験合格（2026-12-31）．光学書込み・負荷時検証は未確認 |
 | 前面拡張 | STW-3125多機能5.25インチパネル装着，A3口高速，C低速，SD/TF読み書き確認．その他4カードスロット・eSATA未検証 |
 | 内部USB | USB32_5_6パネル・USB32_TC2背面C割当計画，背面増設C実装・高速動作確認．USB_3_4とTF依存性確認，USB_5_6予備計画．配線詳細は[I/O受入検査](IOAcceptance.html) |
-| 保全 | SBK-02 Backup03A〜D全4世代作成・Verify完了（使用者報告）．03Dディスク増設完了版．[SBK-03](../Tools/SBK-03.html) `FIAT4500_Backup03Turbo_20270102` 作成・Verify完了．相互複製・実復元未確認 |
+| 保全 | SBK-02 Backup03A〜D全4世代作成・Verify完了（使用者報告）．03Dディスク増設完了版．[SBK-03](../Tools/SBK-03.html) Normal／Turboの2件作成完了（Normal対応領域Verify成功・p2非対応，Turbo Verify完了）．相互複製・実復元未確認 |
 | 電源 | 750W |
 | OS | Windows 11 Home（異種OS連携の検討を目的とした選択） |
 
