@@ -14,7 +14,7 @@ title: "Documents"
 | [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.4，進捗単位の随時記録を採用．文書更新・画像経路再確立・分割バイナリ転送の実績あり．環境別再現試験・公開表示確認は継続． |
 | [Binary Asset Transfer SOP](BinaryAssetTransferSOP.html) | Ver.1.0．原本のSHA-256・分割転送・復元・後処理．Interceptor実証と汎用Pythonツール．ブラウザ表示等は未確認． |
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
-| [三媒体相互保全計画](MutualBackupPlan.html) | Ver.0.1（2027-01-01）採用済み．SBK-02・03・04の配置・容量・検証・再開手順．複製未実施． |
+| [三媒体相互保全計画](MutualBackupPlan.html) | Ver.0.2（2027-01-02）．正本8件（Normal／Turbo含む）・SVG・配置・容量・再開手順．複製未実施． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
 | [再利用SSD導入標準手順書 — PITの構築](ReusedSSD_DeploymentSOP.html) | Ver.1.1（2027-01-01）．FIAT4500基本受入完了，初期化後実測・再起動・未確認事項を追記． |
 | [基準媒体によるI/O検査標準手順](IOBenchmarkSOP.html) | Ver.1.0．BENCH-01／02を用いた接続経路比較，FIAT4500単独測定で実践． |
