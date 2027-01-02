@@ -38,3 +38,7 @@ permalink: /FIAT4500/VisualManual.html
 - 生成画像案そのものは未収録．公開版は正確な情報を優先した再作図である．
 
 関連：[仕様](Specification.html) ／ [構成](Configuration.html) ／ [機能分担](ResourceArchitecture.html) ／ [A2000初回検証](GCTTPilot.html) ／ [Garage Tools](../Tools/)．
+
+## 車のパンフレット風｜編集用改訂版
+
+[FIAT4500 Automotive Catalogue](Catalogue.html) — 5枚のPowerPoint・SVG・原データ．CPU直結／B760経由の接続図を分離し，ドライブ名称・運用状態を台帳に照合した．旧版を保全する．
