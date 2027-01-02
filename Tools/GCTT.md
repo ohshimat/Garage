@@ -54,3 +54,7 @@ Version 1.0｜2027-01-02｜Garage独自GPU受入検査ツール．FIAT4500 Turbo
 - [NVIDIA System Management Interface](https://docs.nvidia.com/deploy/nvidia-smi/)
 
 関連：[GPU受入検査SOP](../Documents/GPUAcceptanceSOP.html) ／ [TOOLS-01](TOOLS-01.html)．
+
+## TOOLS-01への差分配備
+
+完全配備パッケージをマスターに展開し，フォルダ内の `Usage.url` で本ページを参照する．マスター直下の [TOOLS-01更新スクリプト](Tools01Update.html) を使用する．原型と配布版の検証区分は維持する．

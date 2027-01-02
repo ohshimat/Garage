@@ -32,6 +32,7 @@ title: "Tools"
 - [GPU受入検査SOP](../Documents/GPUAcceptanceSOP.html)
 - [TOOLS User Guide](ToolsUserGuide.html) — 目的別利用ガイド・利用できる条件・基本手順
 - [FIAT4500 保守ツール利用ガイド](FIAT4500_Tools_Use_Guide.html) — USB配備済み・機体で直接取得・条件付き・別用途の区分
+- [TOOLS-01 差分更新・利用方法リンク](Tools01Update.html) — マスターから許可済みファイルを照合配備
 - [TOOLS Software Update SOP](SoftwareUpdateSOP.html) — ソフトウェア更新標準手順・アカリへの定型依頼文
 
 - [Rescuezilla Architecture](RescuezillaArchitecture.html) — Live USBと独立復旧環境の技術解説

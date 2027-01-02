@@ -207,3 +207,7 @@ TOOLSマスターから配備先へは，許諾確認済みのファイルを選
 ## 2027-01-02追記｜GPUの個別認識・監視・転送を検証したい
 
 [GCTT Ver.1.0](GCTT.html) — `Hardware/GCTT/1.0/`．GPU-Inventory.ps1，GPU-Monitor.ps1（任意CSV保存），GCTT.ps1．NVIDIA-SMIとCUDA Driver APIを使用．原型はA2000で実機成功，配布版未再試験．[GPU受入検査SOP](../Documents/GPUAcceptanceSOP.html)．
+
+## 2027-01-02｜フォルダから直接利用方法を参照
+
+各ツールフォルダの `Usage.url` からGarageの該当手順を開く．リンクは配備状態やライセンスの許可を意味しない．[更新・リンク一覧](Tools01Update.html)．

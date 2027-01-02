@@ -104,3 +104,7 @@ TOOLS-01は通常のデータ用USBとして保守ソフトウェア・ISO原本
 ## 2027-01-02｜GCTT追加配備
 
 使用者がTOOLS-01への追加を指定．[GCTT Ver.1.0](GCTT.html)のGPU-Inventory.ps1，GPU-Monitor.ps1，GCTT.ps1を `Hardware/GCTT/1.0/` に配備する．GitHubにソース登録，原型実機検証済み・配布版再試験待ち．実USB・ローカルマスターへの複製・ハッシュ照合・SoftwareInventory.csv追記は未確認．既存9件の配備記録は維持．GPU-Z本体は同梱しない．
+
+## 2027-01-02｜利用方法リンクと差分更新
+
+各ツールフォルダに `Usage.url` を配置し，Garageの該当手順を直接参照する．マスター直下に `TOOLS-Usage.url`，`update_tools01.ps1`，`tools01_manifest.csv` を置く．[更新・配備手順](Tools01Update.html)．初期許可対象はGCTT完全パッケージとリンクのみ．現物書込み・更新スクリプトのWindows実機検証は未実施．
