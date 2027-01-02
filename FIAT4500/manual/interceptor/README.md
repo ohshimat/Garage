@@ -9,3 +9,7 @@
 - Browser: [Interceptor Edition](../../Interceptor.html) reconstructs the original and verifies SHA-256 before displaying it and enabling PNG save.
 
 公開対象は生成ポスターのみ．参照写真の原本は含めない．架空の世界観を描くコンセプトアートであり，実機の写真や構成仕様ではない．
+
+## 再利用手順
+
+[Binary Asset Transfer SOP](../../../Documents/BinaryAssetTransferSOP.md) ／ [汎用分割・復元スクリプト](../../../Documents/scripts/binary_archive.py)．2027-01-02，原本を用いたローカル分割・再構成・全バイト比較，破損検出・競合拒否に成功．既存公開アーカイブの12片のハッシュと一致．実ブラウザ表示・登録先から実バイトを取得した復元は未確認．

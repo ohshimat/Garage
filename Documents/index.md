@@ -11,7 +11,8 @@ title: "Documents"
 
 | 文書 | 用途・検証状態 |
 |---|---|
-| [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.2，文書更新実績あり，画像経路再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了． |
+| [Chat-to-GitHub Workflow](ChatToGitHubWorkflow.html) | 対話から成果物登録・検証・再開まで．Ver.0.3，文書更新・画像経路再確立・分割バイナリ転送の実績あり．環境別再現試験・公開表示確認は継続． |
+| [Binary Asset Transfer SOP](BinaryAssetTransferSOP.html) | Ver.1.0．原本のSHA-256・分割転送・復元・後処理．Interceptor実証と汎用Pythonツール．ブラウザ表示等は未確認． |
 | [System Backup SOP](SystemBackupSOP.html) | バックアップ・復旧の公開用標準手順概要．実復元試験未完了． |
 | [三媒体相互保全計画](MutualBackupPlan.html) | Ver.0.1（2027-01-01）採用済み．SBK-02・03・04の配置・容量・検証・再開手順．複製未実施． |
 | [System Migration SOP](SystemMigrationSOP.html) | 三段階の研究環境と移行前整理に基づく移行標準手順．Ver.0.1，計画段階． |
@@ -27,6 +28,6 @@ title: "Documents"
 
 資産台帳・バックアップSOPの完全な原本は非公開管理とし，公開用文書を別途整備する．
 
-更新日：2027-01-01．
+更新日：2027-01-02．
 
 - [GPU受入検査標準手順](GPUAcceptanceSOP.html) — 個別GPU・監視・CUDA転送

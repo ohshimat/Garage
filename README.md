@@ -16,7 +16,8 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 | 手順書 | 主な用途 | 検証状態（各文書参照） |
 |---|---|---|
-| [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.2．文書更新の反復実績あり．画像経路の再確立試験成功．新規チャットでの再現試験・公開表示確認は未完了 |
+| [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.3．文書更新・画像経路再確立・分割転送実績あり．環境別再現試験・公開表示確認は継続 |
+| [Binary Asset Transfer SOP](Documents/BinaryAssetTransferSOP.md) | バイナリ原本の転送・分割・ハッシュ照合・復元・一時中継後処理 | Ver.1.0．Interceptor実証・ローカル汎用ツール試験成功．ブラウザ等未確認 |
 | [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
 | [Triple-Media Mutual Backup Plan](Documents/MutualBackupPlan.md) | 設備整備段階の三媒体相互保全・再開手順 | Ver.0.1（2027-01-01）採用済み，複製未実施 |
 | [System Migration SOP](Documents/SystemMigrationSOP.md) | PC間の研究環境移行，移行前整理，三段階の研究環境の再構築 | Ver.0.1．MousePro27からFIAT4500への適用は計画段階 |
@@ -29,7 +30,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 |---|---|
 | 新しいチャットでGarageの活動を再開する | [Workflow 第7節](Documents/ChatToGitHubWorkflow.md) |
 | 議論からMarkdown文書を作成し，GitHubへ登録する | [Workflow 第3・4節](Documents/ChatToGitHubWorkflow.md) |
-| 現物写真・バイナリ資産を登録する | [Workflow 第5節，特に5.3節](Documents/ChatToGitHubWorkflow.md) |
+| 現物写真・バイナリ資産を登録する | [Workflow 第5節](Documents/ChatToGitHubWorkflow.md) ／ [Binary Asset Transfer SOP](Documents/BinaryAssetTransferSOP.md) |
 | Connectorの接続障害や転送失敗を切り分ける | [Workflow 第6節](Documents/ChatToGitHubWorkflow.md) |
 | システムイメージを保全し，復元を検証する | [System Backup SOP（S01–S09）](Documents/SystemBackupSOP.md) |
 | 設備セットアップまでのイメージを相互保全する | [三媒体相互保全計画](Documents/MutualBackupPlan.md) |
@@ -118,3 +119,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 ## 2027-01-02｜Garage独自GPU受入検査ツール
 
 [GCTT Ver.1.0](Tools/GCTT.md)を登録．一覧・監視・CUDA転送のPowerShellスクリプトと[GPU受入検査SOP](Documents/GPUAcceptanceSOP.md)，[A2000実証記録](FIAT4500/GCTTPilot.md)を保全．TOOLS-01配備指定済み，実媒体コピー・配布版実行未確認．
+
+## 2027-01-02｜無劣化バイナリ分割保全
+
+[Binary Asset Transfer SOP Ver.1.0](Documents/BinaryAssetTransferSOP.md)と[binary_archive.py](Documents/scripts/binary_archive.py)を登録．[Interceptor原本](FIAT4500/manual/interceptor/README.md)の実証から一般化．GitHub接続正常・一括転送失敗を切り分け，全12片照合成功．ローカル分割・復元・破損・競合試験済み．外部中継は既定とせず承認済み例外経路とする．
