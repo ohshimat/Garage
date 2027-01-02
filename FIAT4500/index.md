@@ -11,6 +11,7 @@ title: "FIAT4500"
 
 既存RTX A4500・DDR4・ストレージを活用し，必要な機能に対して投資する．Windows 11 Homeは，OSの相違を吸収できる研究機ネットワークを検討するための意図的な選択である．
 
+- [ビジュアルマニュアル・映画チラシ風資料・編集用PowerPoint](VisualManual.html)
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
