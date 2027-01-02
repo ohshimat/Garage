@@ -17,7 +17,7 @@ title: "FIAT4500"
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
-- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html)
+- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html) ／ [SBK-03（Turbo保全）](../Tools/SBK-03.html)
 - [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 設備セットアップ完了までの保全計画（採用済み）
 - [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.1，基本受入完了実績と安全な再構成手順
 - [A4500受入検査・Normal冬季冷却試験](A4500Acceptance.html) — 物理復旧・621.47・Gen4 x16・全測定値・比較グラフ
@@ -69,3 +69,7 @@ M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使�
 ## 2027-01-02夜｜Turboアイドル基準値
 
 GPU-Z 2.72.0で両GPU負荷0%・Idle．A4500 28.3℃／14.8W，A2000 27.6℃／3.9W（参考合算18.7W）．[全測定値・評価](GCTTPilot.html)を追記．A2000初期CUDA転送試験とアイドル測定は確認済みだが，両GPU同時高負荷・夏季・恒久固定等の検証は別工程．
+
+## 2027-01-02夜｜Turboシステム保全
+
+[SBK-03](../Tools/SBK-03.html)に `FIAT4500_Backup03Turbo_20270102` の作成・Verify完了（使用者報告）．Turbo稼働段階の保全基準点．物理ラベル確認，実復元・相互複製未確認．
