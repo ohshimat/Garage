@@ -23,6 +23,7 @@ title: "FIAT4500"
 - [A4500受入検査・Normal冬季冷却試験](A4500Acceptance.html) — 物理復旧・621.47・Gen4 x16・全測定値・比較グラフ
 - [I/O装備受入検査](IOAcceptance.html) — STW-3125・背面C・BENCH測定値・暫定採用
 - [Turbo支持構造検討](TurboMountPlan.html) — A2000固定・継続設置決定，具体的支持構造は未照合
+- [研究環境構築前のデータ整理・保全計画](DataPreparationPlan.html) — DOCK優先の提案・未実施
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 - [活動適応型資源割当の実機試験計画](ResourceAllocationTestPlan.html) — 比較実験・計測・再現性（未実施）
 
