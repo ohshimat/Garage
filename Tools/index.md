@@ -21,6 +21,7 @@ title: "Tools"
 - [SBK-00](SBK-00.html) — FIAT4500 Backup 00専用HDD（NFC参照先）
 - [SBK-01](SBK-01.html) — FIAT4500 Backup 01専用HDD（NFC参照先）
 - [SBK-02](SBK-02.html) — 03A〜03D，ディスク増設完了版03D作成・Verify成功（NFC参照先）
+- [SBK-03](SBK-03.html) — FIAT4500 Turbo，2027-01-02 Backup03Turbo作成・Verify完了（NFC参照先）
 - [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 採用済み，複製未実施
 - [TOOLS-01](TOOLS-01.html) — 64GB USB 3.0保守ソフトウェア用USBの個別記録（NFC参照先）
 
