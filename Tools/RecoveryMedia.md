@@ -18,6 +18,8 @@ title: "Recovery Media"
 
 ## システムイメージ保管媒体
 
+SBK-00〜04は，研究データ・本格的研究アプリ環境の導入前の機体・システム基盤を復旧するための五媒体保存版体系．日常バックアップとは分離し，正本を上書きしない．現状は4媒体・正本8件，SBK-04配備・相互複製・実復元は未確認．
+
 ![SBK相互バックアップシステム](../Documents/SBK_MutualBackupSystem.svg)
 
 [SVG原図](../Documents/SBK_MutualBackupSystem.svg) ／ [三媒体相互保全計画](../Documents/MutualBackupPlan.html)．正本作成実績と複製計画を区別する．
