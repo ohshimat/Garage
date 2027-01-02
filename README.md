@@ -19,7 +19,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.4．進捗ごとの随時記録を採用．文書更新・画像経路再確立・分割転送実績あり．環境別再現試験・公開表示確認は継続 |
 | [Binary Asset Transfer SOP](Documents/BinaryAssetTransferSOP.md) | バイナリ原本の転送・分割・ハッシュ照合・復元・一時中継後処理 | Ver.1.0．Interceptor実証・ローカル汎用ツール試験成功．ブラウザ等未確認 |
 | [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
-| [Triple-Media Mutual Backup Plan](Documents/MutualBackupPlan.md) | 設備整備段階の三媒体相互保全・再開手順 | Ver.0.1（2027-01-01）採用済み，複製未実施 |
+| [Triple-Media Mutual Backup Plan](Documents/MutualBackupPlan.md) | 設備整備段階の三媒体相互保全・再開手順 | Ver.0.2（2027-01-02）正本8件，Normal／Turbo保全済み，複製未実施 |
 | [System Migration SOP](Documents/SystemMigrationSOP.md) | PC間の研究環境移行，移行前整理，三段階の研究環境の再構築 | Ver.0.1．MousePro27からFIAT4500への適用は計画段階 |
 | [Reused SSD Deployment SOP](Documents/ReusedSSD_DeploymentSOP.md) | 中古SSDの受入・点検・保全・起動確認・再構成 | Ver.1.1（2027-01-01）．PIT基本受入完了，個別手順・長時間負荷未確認 |
 | [I/O Benchmark SOP](Documents/IOBenchmarkSOP.md) | 基準媒体によるUSB・カードリーダー比較 | Ver.1.0．FIAT4500単独測定で実践 |
