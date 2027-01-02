@@ -18,6 +18,10 @@ title: "Recovery Media"
 
 ## システムイメージ保管媒体
 
+![SBK相互バックアップシステム](../Documents/SBK_MutualBackupSystem.svg)
+
+[SVG原図](../Documents/SBK_MutualBackupSystem.svg) ／ [三媒体相互保全計画](../Documents/MutualBackupPlan.html)．正本作成実績と複製計画を区別する．
+
 | ID | 装備・用途 | 状態 |
 |---|---|---|
 | [SBK-00](SBK-00.html) | I-O DATA 500GB HDD，FIAT4500 Backup 00専用 | 2026-12-28作成成功・対応範囲検証済み．NFC装着済み，URL書込み・読取り未確認．実復元未試験 |
