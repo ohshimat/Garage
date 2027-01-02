@@ -113,4 +113,4 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 ## 2027-01-02｜携帯整備メディアキット
 
-[PIT KIT-01](Tools/PIT-KIT-01.md)を登録．RESC・TOOLS・BENCHを個体管理したまま一つの携行単位として管理する．NFC固定URL：https://ohshimat.github.io/Garage/Tools/PIT-KIT-01.html ．ケース・ラベル確認済み，実収納・NFC書込み読取りは未確認．
+[PIT KIT-01](Tools/PIT-KIT-01.md)を登録．RESC・TOOLS・BENCHを個体管理したまま一つの携行単位として管理する．NFC固定URL：https://ohshimat.github.io/Garage/Tools/PIT-KIT-01.html ．ケース・ラベル確認済み，2027-01-02 NFCラベル完了（使用者報告）．実収納・実読取り試験は未報告．
