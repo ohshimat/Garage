@@ -51,3 +51,5 @@ FIAT4500 Normal（RTX A4500 20GB）とTurbo（RTX A4500 20GB＋RTX A2000 12GB）
 ## 2027-01-02夜｜Normal記録の欠落訂正
 
 使用者からSBK-03にはNormalとTurboの2件が保存されている旨の指摘を受け，先行チャットの名称確定・Normal検証記録を回収し，本台帳に追記した．旧記録のTurboのみという記載を訂正する．NFC固定URLは変更しない．
+
+関連図：[SBK相互バックアップシステム（SVG）](../Documents/SBK_MutualBackupSystem.svg)．正本8件の保全実績と複製計画の関係を示す．
