@@ -17,7 +17,7 @@ title: "FIAT4500"
 - [仕様](Specification.html)
 - [構成](Configuration.html)
 - [整備手帳（公開用）](MaintenanceLog.html)
-- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html) ／ [SBK-03（Turbo保全）](../Tools/SBK-03.html)
+- [システム保全世代一覧](../Tools/RecoveryMedia.html) ／ [SBK-02（段階別実績，旧SBK-03）](../Tools/SBK-02.html) ／ [SBK-03（Normal／Turbo保全）](../Tools/SBK-03.html)
 - [三媒体相互保全計画](../Documents/MutualBackupPlan.html) — 設備セットアップ完了までの保全計画（採用済み）
 - [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.1，基本受入完了実績と安全な再構成手順
 - [A4500受入検査・Normal冬季冷却試験](A4500Acceptance.html) — 物理復旧・621.47・Gen4 x16・全測定値・比較グラフ
@@ -30,7 +30,7 @@ title: "FIAT4500"
 
 ## 最新進捗（2027-01-02）
 
-**FIAT4500 Normal（旧Standard）基本受入合格．** 冬季約22℃・側板閉鎖・追加ファンなしのRender Testで約15分で温度がほぼ平衡（使用者報告）．終了直前GPU70.4℃／VRAM76.0℃／173.0W，終了約5分後GPU32.5℃，最終アイドル30.1℃／10.4W．[全測定値・グラフ](A4500Acceptance.html)はA4500受入検査第7節．次期SBK-03保全予定．夏季・最大負荷・Turbo未検証．
+**FIAT4500 Normal（旧Standard）基本受入合格．** 冬季約22℃・側板閉鎖・追加ファンなしのRender Testで約15分で温度がほぼ平衡（使用者報告）．終了直前GPU70.4℃／VRAM76.0℃／173.0W，終了約5分後GPU32.5℃，最終アイドル30.1℃／10.4W．[全測定値・グラフ](A4500Acceptance.html)はA4500受入検査第7節．同日SBK-03にNormal保全点作成・対応領域Verify成功（p2非対応）．夏季・最大負荷は未検証．
 
 ## 2027-01-01夜〜02未明の進捗
 
@@ -70,9 +70,9 @@ M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使�
 
 GPU-Z 2.72.0で両GPU負荷0%・Idle．A4500 28.3℃／14.8W，A2000 27.6℃／3.9W（参考合算18.7W）．[全測定値・評価](GCTTPilot.html)を追記．A2000初期CUDA転送試験とアイドル測定は確認済みだが，両GPU同時高負荷・夏季等の検証は別工程．
 
-## 2027-01-02夜｜Turboシステム保全
+## 2027-01-02｜Normal／Turboシステム保全
 
-[SBK-03](../Tools/SBK-03.html)に `FIAT4500_Backup03Turbo_20270102` の作成・Verify完了（使用者報告）．Turbo稼働段階の保全基準点．物理ラベル確認，実復元・相互複製未確認．
+[SBK-03](../Tools/SBK-03.html)に `FIAT4500_Backup03Normal_20270102` と `FIAT4500_Backup03Turbo_20270102` の2イメージを作成．Normal対応領域Verify成功（8.1分，p2非対応），Turbo Verify完了．二つの復旧基準点．物理ラベル確認，実復元・相互複製未確認．
 
 ## 2027-01-02夜｜Turbo現行採用構成
 
