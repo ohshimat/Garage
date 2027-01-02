@@ -15,11 +15,11 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 
 | 活動 | 現在の方針・状態 |
 |---|---|
-| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[03D作成・Verify成功](Tools/SBK-02.html)（2027-01-01，ディスク増設完了版）．M2_2 512GB PITの基本受入完了，公称30.512TB（長時間運用未検証）．STW-3125多機能パネル・背面USB-C装着・主要I/O検査完了，暫定採用．A4500再装着・認識・映像・621.47・Gen4 x16・簡易描画確認済み．Normal冬季側板閉鎖の簡易負荷・復帰合格．Turbo初期CUDA転送・アイドル測定済み，[SBK-03 Turbo保全](Tools/SBK-03.html)作成・Verify完了．長時間最大負荷・夏季・同時高負荷未検証． |
+| [FIAT4500計画](FIAT4500/) | 64GB初期受入試験合格，SATAデバイス5台の設置と初期動作検証完了（HDD4台SMART正常・Blu-ray読取り成功）．D:を最新システムバックアップ保存先に決定．[03D作成・Verify成功](Tools/SBK-02.html)（2027-01-01，ディスク増設完了版）．M2_2 512GB PITの基本受入完了，公称30.512TB（長時間運用未検証）．STW-3125多機能パネル・背面USB-C装着・主要I/O検査完了，暫定採用．A4500再装着・認識・映像・621.47・Gen4 x16・簡易描画確認済み．Normal冬季側板閉鎖の簡易負荷・復帰合格．Turbo初期CUDA転送・アイドル測定済み，[SBK-03 Normal／Turbo保全](Tools/SBK-03.html)2件作成，Normal対応領域Verify成功（p2非対応）・Turbo Verify完了．長時間最大負荷・夏季・同時高負荷未検証． |
 | [再利用SSD導入標準手順書（PIT）](Documents/ReusedSSD_DeploymentSOP.html) | 2027-01-01：P: PIT認識，SMART 95%，簡易性能測定・主要旧データ確認・再点検完了．初期化後読込み3201.35／書込み1664.16 MB/s（SEQ1M Q8T1）．全ベーシックデータパーティション化・正常再起動確認済み．SOP Ver.1.1へ実績追記済み．長時間負荷・個別操作証跡は未確認． |
 | [三媒体相互保全計画](Documents/MutualBackupPlan.html) | 2027-01-01採用．SBK-02のBackup03D作成・Verify成功，ディスク増設完了版．SBK-02・03・04で相互保全（複製未実施）． |
 | [FIAT4500 I/O装備受入検査](FIAT4500/IOAcceptance.html) | USB-A3口・増設背面C高速，前面C低速，SD/TF動作確認．BENCH-01／02採用．残る端子・同時帯域未検証． |
-| [FIAT4500 Normal 冬季冷却試験・グラフ](FIAT4500/A4500Acceptance.html) | 1月2日，側板閉鎖・約22℃・追加ファンなし．負荷終了直前GPU70.4℃／VRAM76℃／173W，最終アイドル30.1℃／10.4W．基本受入合格．後続の[SBK-03 Turbo保全](Tools/SBK-03.html)作成・Verify完了．TOOLS移行未確認． |
+| [FIAT4500 Normal 冬季冷却試験・グラフ](FIAT4500/A4500Acceptance.html) | 1月2日，側板閉鎖・約22℃・追加ファンなし．負荷終了直前GPU70.4℃／VRAM76℃／173W，最終アイドル30.1℃／10.4W．基本受入合格．後続の[SBK-03 Normal／Turbo保全](Tools/SBK-03.html)2件作成．TOOLS移行未確認． |
 | [Turbo支持構造検討](FIAT4500/TurboMountPlan.html) | A2000両端2穴・M2ネジ・二段ワッシャー案．無加工・復帰可能な支持を検討，未実装． |
 | [MousePro27復旧診断](MousePro27/) | CPUファン回転，映像・ディスクアクセス・UEFI表示なし．非破壊診断で改善なし．A4500はFIAT4500に維持し，独立診断を2027年へ継続． |
 | [RAM・GPUの構成計画](FIAT4500/Configuration.html) | 64GB初期検証済み．30cmライザー先行接続，A2000搭載・96GB試験は未検証． |
@@ -59,7 +59,7 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 - [SBK-00](Tools/SBK-00.html) — FIAT4500の初期設定前システム保全媒体
 - [SBK-01](Tools/SBK-01.html) — FIAT4500の初期設定後システム保全媒体
 - [SBK-02](Tools/SBK-02.html) — 03A〜03D，ディスク増設完了版03D作成・Verify成功
-- [SBK-03](Tools/SBK-03.html) — FIAT4500 Turbo，Backup03Turbo作成・Verify完了（2027-01-02）
+- [SBK-03](Tools/SBK-03.html) — FIAT4500 Normal／Turboの2件作成（2027-01-02），Normal対応領域Verify成功・p2非対応，Turbo Verify完了
 - [三媒体相互保全計画](Documents/MutualBackupPlan.html) — 採用済みの配置計画
 - [Recovery Media（保全世代一覧）](Tools/RecoveryMedia.html)
 - [TOOLS-01](Tools/TOOLS-01.html) — FIAT4500専用の64GB保守ソフトウェア用USB
