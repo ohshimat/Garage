@@ -16,7 +16,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 
 | 手順書 | 主な用途 | 検証状態（各文書参照） |
 |---|---|---|
-| [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.3．文書更新・画像経路再確立・分割転送実績あり．環境別再現試験・公開表示確認は継続 |
+| [Chat-to-GitHub Workflow](Documents/ChatToGitHubWorkflow.md) | チャットでの議論，成果物の作成・登録，検証，共同作業の再開 | Ver.0.4．進捗ごとの随時記録を採用．文書更新・画像経路再確立・分割転送実績あり．環境別再現試験・公開表示確認は継続 |
 | [Binary Asset Transfer SOP](Documents/BinaryAssetTransferSOP.md) | バイナリ原本の転送・分割・ハッシュ照合・復元・一時中継後処理 | Ver.1.0．Interceptor実証・ローカル汎用ツール試験成功．ブラウザ等未確認 |
 | [System Backup SOP](Documents/SystemBackupSOP.md) | システムのバックアップ，回復メディア，復旧試験，基準状態の保全 | 原本Ver.0.1に基づく公開用概要．実復元試験未完了 |
 | [Triple-Media Mutual Backup Plan](Documents/MutualBackupPlan.md) | 設備整備段階の三媒体相互保全・再開手順 | Ver.0.1（2027-01-01）採用済み，複製未実施 |
@@ -29,6 +29,7 @@ Markdownを原本とし，GitHub Pagesで閲覧する．公開可能な情報の
 | 作業 | 参照先 |
 |---|---|
 | 新しいチャットでGarageの活動を再開する | [Workflow 第7節](Documents/ChatToGitHubWorkflow.md) |
+| 進捗が生じるごとに共有記憶へ還元する | [Workflow 第3.1節](Documents/ChatToGitHubWorkflow.md) |
 | 議論からMarkdown文書を作成し，GitHubへ登録する | [Workflow 第3・4節](Documents/ChatToGitHubWorkflow.md) |
 | 現物写真・バイナリ資産を登録する | [Workflow 第5節](Documents/ChatToGitHubWorkflow.md) ／ [Binary Asset Transfer SOP](Documents/BinaryAssetTransferSOP.md) |
 | Connectorの接続障害や転送失敗を切り分ける | [Workflow 第6節](Documents/ChatToGitHubWorkflow.md) |
