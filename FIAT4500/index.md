@@ -22,7 +22,7 @@ title: "FIAT4500"
 - [再利用SSD導入標準手順書 — PITの構築](../Documents/ReusedSSD_DeploymentSOP.html) — Ver.1.1，基本受入完了実績と安全な再構成手順
 - [A4500受入検査・Normal冬季冷却試験](A4500Acceptance.html) — 物理復旧・621.47・Gen4 x16・全測定値・比較グラフ
 - [I/O装備受入検査](IOAcceptance.html) — STW-3125・背面C・BENCH測定値・暫定採用
-- [Turbo支持構造検討](TurboMountPlan.html) — A2000両端支持・二段ワッシャー案（未実装）
+- [Turbo支持構造検討](TurboMountPlan.html) — A2000固定・継続設置決定，具体的支持構造は未照合
 - [機能分担アーキテクチャ](ResourceArchitecture.html) — 多層ストレージ・二重AIの物理実装構想
 - [活動適応型資源割当の実機試験計画](ResourceAllocationTestPlan.html) — 比較実験・計測・再現性（未実施）
 
@@ -68,8 +68,12 @@ M2_2にLITE-ON 512GBを装着しUEFI認識，M2_1を優先起動に設定（使�
 
 ## 2027-01-02夜｜Turboアイドル基準値
 
-GPU-Z 2.72.0で両GPU負荷0%・Idle．A4500 28.3℃／14.8W，A2000 27.6℃／3.9W（参考合算18.7W）．[全測定値・評価](GCTTPilot.html)を追記．A2000初期CUDA転送試験とアイドル測定は確認済みだが，両GPU同時高負荷・夏季・恒久固定等の検証は別工程．
+GPU-Z 2.72.0で両GPU負荷0%・Idle．A4500 28.3℃／14.8W，A2000 27.6℃／3.9W（参考合算18.7W）．[全測定値・評価](GCTTPilot.html)を追記．A2000初期CUDA転送試験とアイドル測定は確認済みだが，両GPU同時高負荷・夏季等の検証は別工程．
 
 ## 2027-01-02夜｜Turboシステム保全
 
 [SBK-03](../Tools/SBK-03.html)に `FIAT4500_Backup03Turbo_20270102` の作成・Verify完了（使用者報告）．Turbo稼働段階の保全基準点．物理ラベル確認，実復元・相互複製未確認．
+
+## 2027-01-02夜｜Turbo現行採用構成
+
+2027-01-02夜，使用者がRTX A2000の固定完了とアイドル状態の安定性確認を報告し，現状のまま継続設置することを決定．Turboを現行採用構成とする．固定方法の詳細・固定強度の定量評価・絶縁／移動耐性・両GPU同時高負荷・長時間負荷・夏季冷却は未確認．
