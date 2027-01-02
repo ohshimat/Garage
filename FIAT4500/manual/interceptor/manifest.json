@@ -1,0 +1,86 @@
+{
+  "format": "Garage split binary archive v1",
+  "title": "FIAT4500 — Interceptor Edition",
+  "created": "2027-01-02",
+  "filename": "FIAT4500_Interceptor_20270102.png",
+  "media_type": "image/png",
+  "width": 1024,
+  "height": 1536,
+  "size": 3566510,
+  "sha256": "9e608133e8e36a837de57b75fe842fc90bf0de8a8602495279b23436285e3e09",
+  "git_blob_sha1": "d2e469a1617f77431f969b533d41caf04b49b85c",
+  "parts": [
+    {
+      "file": "parts/part-01.bin",
+      "size": 300000,
+      "git_blob_sha1": "dc83027fc2e7138bf3fbf8723c78fb586a07d33e",
+      "sha256": "3af4bd3a2aedbc69a6bcd8f55e5cb84528314702a4b762c25987b6d818aa26c5"
+    },
+    {
+      "file": "parts/part-02.bin",
+      "size": 300000,
+      "git_blob_sha1": "b53377b98b5e8939c58fb11f3306b1c6c5db3c3c",
+      "sha256": "1629a159e70e811dadd1b212c349cbf91f38de832cd64daed5be492d4ccfe706"
+    },
+    {
+      "file": "parts/part-03.bin",
+      "size": 300000,
+      "git_blob_sha1": "81e6f2e7020c2828150086d7c5f008439f701728",
+      "sha256": "8631a2bf6dab9256ec4a98d307148c7a2580110ceec9d0e60d6d68ab7f13714a"
+    },
+    {
+      "file": "parts/part-04.bin",
+      "size": 300000,
+      "git_blob_sha1": "b5a14e1b09a8233e86337d305656026763323eea",
+      "sha256": "acd31522b0f41969cec3cb4ddb4ad7a3fef7821d2fc6b38e03ec888edda24ff7"
+    },
+    {
+      "file": "parts/part-05.bin",
+      "size": 300000,
+      "git_blob_sha1": "0d2e0a1d181317e8e8d760e7b3f0ea5875992c1b",
+      "sha256": "2a9f8ab24923760af3fabaa137c283398d3edd60684a4594a643051e3b62f48e"
+    },
+    {
+      "file": "parts/part-06.bin",
+      "size": 300000,
+      "git_blob_sha1": "1a841e19c653e3b8950b62b294e98c2df8fc8a9f",
+      "sha256": "53d16eb25eee22dbf7bdc011c74129acb3b2cb9a37a1feb0bdd84b50179f79d8"
+    },
+    {
+      "file": "parts/part-07.bin",
+      "size": 300000,
+      "git_blob_sha1": "1540572151d5ad660ba54e5f48e91777d9df04eb",
+      "sha256": "e0693cf7d5a0bee496a32e74e369876c8b409ff67a2fc75190a3c8d09329f10a"
+    },
+    {
+      "file": "parts/part-08.bin",
+      "size": 300000,
+      "git_blob_sha1": "11855b7612d411fdc80fef84796fad9f7868bea9",
+      "sha256": "7f0026b0023bef8371c5460c4ede524c10d8c660e94f93a6bb1d3d40746161f7"
+    },
+    {
+      "file": "parts/part-09.bin",
+      "size": 300000,
+      "git_blob_sha1": "9062e556c1d56d26599349e31ffd73070a098f84",
+      "sha256": "8277af599a43ad0dc919e2e6715d25d6aa9b47286a4c8b0bebbb25d575d1ff75"
+    },
+    {
+      "file": "parts/part-10.bin",
+      "size": 300000,
+      "git_blob_sha1": "c52208ccbf3eaa087ff9187ad2a88a91aaa575d4",
+      "sha256": "0f380f0942fdc5bda53ad4e3cb1c4c29158e8511404ccd2a7bc98d95130ac808"
+    },
+    {
+      "file": "parts/part-11.bin",
+      "size": 300000,
+      "git_blob_sha1": "353d019755352c5315b8138754203bc97d22baf2",
+      "sha256": "02a4d262336aaa92f27455cccc9636242c6ba4ad467e4fd84f152fa75edfdb33"
+    },
+    {
+      "file": "parts/part-12.bin",
+      "size": 266510,
+      "git_blob_sha1": "2da0d20979e4dc455f83546d497aaa49d6669a27",
+      "sha256": "9d77f74d8849517e6e300aaf158b1c7f73952045fafb7371fa25bb4e6b59a212"
+    }
+  ]
+}

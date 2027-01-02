@@ -42,3 +42,7 @@ permalink: /FIAT4500/VisualManual.html
 ## 車のパンフレット風｜編集用改訂版
 
 [FIAT4500 Automotive Catalogue](Catalogue.html) — 5枚のPowerPoint・SVG・原データ．CPU直結／B760経由の接続図を分離し，ドライブ名称・運用状態を台帳に照合した．旧版を保全する．
+
+## Interceptor Edition
+
+[荒野のFIAT4500 — 映画ポスター](Interceptor.html)．2027-01-02生成コンセプトアート．元画像を分割アーカイブとして無劣化保全し，公開ページで復元・照合する．
