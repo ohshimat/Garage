@@ -74,3 +74,5 @@ Garageは，既存資産を再構成し，異なるハードウェア・OSを活
 更新日：2027-01-02
 
 - [GCTT — Garage GPU受入検査ツール](Tools/GCTT.html) ／ [A2000実証結果・監視グラフ](FIAT4500/GCTTPilot.html)
+
+2027-01-02夜：FIAT4500はA2000固定・アイドル安定性確認を経て，Turboを現行採用構成とする（使用者決定）．[実機検証](FIAT4500/GCTTPilot.html) ／ [SBK-03](Tools/SBK-03.html)．同時高負荷・夏季未検証．
